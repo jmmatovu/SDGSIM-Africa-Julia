@@ -8,7 +8,7 @@ backup-before-hhdsurvey/
 *.g00
 *.log
 defaults.gdx
-reference/gams-mod.gdx
+**/reference/gams-mod.gdx
 __pycache__/
 *.pyc
 *.zip
@@ -20,4 +20,4 @@ persons.csv
 # raw GTAP database (GTAP-SAM of all regions)
 gsam.parquet
 gsam.rds
-data/gtap/GSAM.csv
+**/gtap/GSAM.csv
