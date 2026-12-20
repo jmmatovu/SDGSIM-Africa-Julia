@@ -1,0 +1,11 @@
+area,group,budget_share,elasticity_raw,elasticity,survey,year
+rural,food,0.6363,0.9197,0.9197,NLSS 2018/19,2018
+rural,hlthedu,0.1045,1.2759,1.2759,NLSS 2018/19,2018
+rural,housing,0.0734,0.7448,0.7448,NLSS 2018/19,2018
+rural,durables,0.0398,0.8514,0.8514,NLSS 2018/19,2018
+rural,other,0.1459,1.3213,1.3213,NLSS 2018/19,2018
+urban,food,0.552,0.8292,0.8292,NLSS 2018/19,2018
+urban,hlthedu,0.1034,1.2606,1.2606,NLSS 2018/19,2018
+urban,housing,0.1102,0.9633,0.9633,NLSS 2018/19,2018
+urban,durables,0.0417,0.9437,0.9437,NLSS 2018/19,2018
+urban,other,0.1926,1.3825,1.3825,NLSS 2018/19,2018

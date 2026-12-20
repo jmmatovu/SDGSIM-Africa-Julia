@@ -1,0 +1,11 @@
+area,group,budget_share,elasticity_raw,elasticity,survey,year
+rural,food,0.7049,0.9071,0.9071,NPS Wave 4 2014/15,2014
+rural,hlthedu,0.0568,1.3482,1.3482,NPS Wave 4 2014/15,2014
+rural,housing,0.0735,0.8418,0.8418,NPS Wave 4 2014/15,2014
+rural,durables,0.0074,1.5377,1.5377,NPS Wave 4 2014/15,2014
+rural,other,0.1574,1.339,1.339,NPS Wave 4 2014/15,2014
+urban,food,0.5624,0.8333,0.8333,NPS Wave 4 2014/15,2014
+urban,hlthedu,0.0665,1.653,1.653,NPS Wave 4 2014/15,2014
+urban,housing,0.1627,0.924,0.924,NPS Wave 4 2014/15,2014
+urban,durables,0.013,1.4033,1.4033,NPS Wave 4 2014/15,2014
+urban,other,0.1954,1.294,1.294,NPS Wave 4 2014/15,2014

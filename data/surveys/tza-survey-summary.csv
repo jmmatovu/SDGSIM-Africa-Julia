@@ -1,0 +1,3 @@
+area,households,population,hhsize,poverty_p0,gini,pc_consumption_usd,frisch,obs,survey,year
+rural,6649353,33949812,5.11,0.3073,0.355,379.6,-4.244,2096,NPS Wave 4 2014/15,2014
+urban,3501314,14151563,4.04,0.0637,0.4134,980.0,-3.016,1256,NPS Wave 4 2014/15,2014

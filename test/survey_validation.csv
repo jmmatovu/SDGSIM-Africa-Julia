@@ -1,0 +1,911 @@
+iso3,file,area,field,python,julia,reldiff,ok
+BEN,ben-les-parameters.csv,rural,food.budget_share,0.5843,0.5843,0.0,true
+BEN,ben-les-parameters.csv,rural,food.elasticity_raw,0.9893,0.9893,0.0,true
+BEN,ben-les-parameters.csv,rural,food.elasticity,0.9893,0.9893,0.0,true
+BEN,ben-les-parameters.csv,rural,food.survey,EHCVM 2018/19,EHCVM 2018/19,0.0,true
+BEN,ben-les-parameters.csv,rural,food.year,2018,2018,0.0,true
+BEN,ben-les-parameters.csv,rural,hlthedu.budget_share,0.0686,0.0686,0.0,true
+BEN,ben-les-parameters.csv,rural,hlthedu.elasticity_raw,1.0699,1.0699,0.0,true
+BEN,ben-les-parameters.csv,rural,hlthedu.elasticity,1.0699,1.0699,0.0,true
+BEN,ben-les-parameters.csv,rural,hlthedu.survey,EHCVM 2018/19,EHCVM 2018/19,0.0,true
+BEN,ben-les-parameters.csv,rural,hlthedu.year,2018,2018,0.0,true
+BEN,ben-les-parameters.csv,rural,housing.budget_share,0.1227,0.1227,0.0,true
+BEN,ben-les-parameters.csv,rural,housing.elasticity_raw,0.6814,0.6814,0.0,true
+BEN,ben-les-parameters.csv,rural,housing.elasticity,0.6814,0.6814,0.0,true
+BEN,ben-les-parameters.csv,rural,housing.survey,EHCVM 2018/19,EHCVM 2018/19,0.0,true
+BEN,ben-les-parameters.csv,rural,housing.year,2018,2018,0.0,true
+BEN,ben-les-parameters.csv,rural,durables.budget_share,0.0295,0.0295,0.0,true
+BEN,ben-les-parameters.csv,rural,durables.elasticity_raw,1.2075,1.2075,0.0,true
+BEN,ben-les-parameters.csv,rural,durables.elasticity,1.2075,1.2075,0.0,true
+BEN,ben-les-parameters.csv,rural,durables.survey,EHCVM 2018/19,EHCVM 2018/19,0.0,true
+BEN,ben-les-parameters.csv,rural,durables.year,2018,2018,0.0,true
+BEN,ben-les-parameters.csv,rural,other.budget_share,0.1948,0.1948,0.0,true
+BEN,ben-les-parameters.csv,rural,other.elasticity_raw,1.1768,1.1768,0.0,true
+BEN,ben-les-parameters.csv,rural,other.elasticity,1.1768,1.1768,0.0,true
+BEN,ben-les-parameters.csv,rural,other.survey,EHCVM 2018/19,EHCVM 2018/19,0.0,true
+BEN,ben-les-parameters.csv,rural,other.year,2018,2018,0.0,true
+BEN,ben-les-parameters.csv,urban,food.budget_share,0.5351,0.5351,0.0,true
+BEN,ben-les-parameters.csv,urban,food.elasticity_raw,0.8891,0.8891,0.0,true
+BEN,ben-les-parameters.csv,urban,food.elasticity,0.8891,0.8891,0.0,true
+BEN,ben-les-parameters.csv,urban,food.survey,EHCVM 2018/19,EHCVM 2018/19,0.0,true
+BEN,ben-les-parameters.csv,urban,food.year,2018,2018,0.0,true
+BEN,ben-les-parameters.csv,urban,hlthedu.budget_share,0.0726,0.0726,0.0,true
+BEN,ben-les-parameters.csv,urban,hlthedu.elasticity_raw,1.2145,1.2145,0.0,true
+BEN,ben-les-parameters.csv,urban,hlthedu.elasticity,1.2145,1.2145,0.0,true
+BEN,ben-les-parameters.csv,urban,hlthedu.survey,EHCVM 2018/19,EHCVM 2018/19,0.0,true
+BEN,ben-les-parameters.csv,urban,hlthedu.year,2018,2018,0.0,true
+BEN,ben-les-parameters.csv,urban,housing.budget_share,0.1453,0.1453,0.0,true
+BEN,ben-les-parameters.csv,urban,housing.elasticity_raw,0.865,0.865,0.0,true
+BEN,ben-les-parameters.csv,urban,housing.elasticity,0.865,0.865,0.0,true
+BEN,ben-les-parameters.csv,urban,housing.survey,EHCVM 2018/19,EHCVM 2018/19,0.0,true
+BEN,ben-les-parameters.csv,urban,housing.year,2018,2018,0.0,true
+BEN,ben-les-parameters.csv,urban,durables.budget_share,0.038,0.038,0.0,true
+BEN,ben-les-parameters.csv,urban,durables.elasticity_raw,1.4916,1.4916,0.0,true
+BEN,ben-les-parameters.csv,urban,durables.elasticity,1.4916,1.4916,0.0,true
+BEN,ben-les-parameters.csv,urban,durables.survey,EHCVM 2018/19,EHCVM 2018/19,0.0,true
+BEN,ben-les-parameters.csv,urban,durables.year,2018,2018,0.0,true
+BEN,ben-les-parameters.csv,urban,other.budget_share,0.209,0.209,0.0,true
+BEN,ben-les-parameters.csv,urban,other.elasticity_raw,1.2137,1.2137,0.0,true
+BEN,ben-les-parameters.csv,urban,other.elasticity,1.2137,1.2137,0.0,true
+BEN,ben-les-parameters.csv,urban,other.survey,EHCVM 2018/19,EHCVM 2018/19,0.0,true
+BEN,ben-les-parameters.csv,urban,other.year,2018,2018,0.0,true
+BEN,ben-survey-summary.csv,rural,households,1203913,1203913,0.0,true
+BEN,ben-survey-summary.csv,rural,population,6492428,6492428,0.0,true
+BEN,ben-survey-summary.csv,rural,hhsize,5.39,5.39,0.0,true
+BEN,ben-survey-summary.csv,rural,poverty_p0,0.4419,0.4419,0.0,true
+BEN,ben-survey-summary.csv,rural,gini,0.324,0.324,0.0,true
+BEN,ben-survey-summary.csv,rural,pc_consumption_usd,525.8,525.8,0.0,true
+BEN,ben-survey-summary.csv,rural,frisch,-3.774,-3.774,0.0,true
+BEN,ben-survey-summary.csv,rural,obs,4072,4072,0.0,true
+BEN,ben-survey-summary.csv,rural,survey,EHCVM 2018/19,EHCVM 2018/19,0.0,true
+BEN,ben-survey-summary.csv,rural,year,2018,2018,0.0,true
+BEN,ben-survey-summary.csv,urban,households,1047614,1047614,0.0,true
+BEN,ben-survey-summary.csv,urban,population,5206638,5206638,0.0,true
+BEN,ben-survey-summary.csv,urban,hhsize,4.97,4.97,0.0,true
+BEN,ben-survey-summary.csv,urban,poverty_p0,0.314,0.314,0.0,true
+BEN,ben-survey-summary.csv,urban,gini,0.3596,0.3596,0.0,true
+BEN,ben-survey-summary.csv,urban,pc_consumption_usd,813.1,813.1,0.0,true
+BEN,ben-survey-summary.csv,urban,frisch,-3.226,-3.226,0.0,true
+BEN,ben-survey-summary.csv,urban,obs,3940,3940,0.0,true
+BEN,ben-survey-summary.csv,urban,survey,EHCVM 2018/19,EHCVM 2018/19,0.0,true
+BEN,ben-survey-summary.csv,urban,year,2018,2018,0.0,true
+BFA,bfa-les-parameters.csv,rural,food.budget_share,0.5262,0.5262,0.0,true
+BFA,bfa-les-parameters.csv,rural,food.elasticity_raw,1.0615,1.0615,0.0,true
+BFA,bfa-les-parameters.csv,rural,food.elasticity,1.0615,1.0615,0.0,true
+BFA,bfa-les-parameters.csv,rural,food.survey,EHCVM 2018/19,EHCVM 2018/19,0.0,true
+BFA,bfa-les-parameters.csv,rural,food.year,2018,2018,0.0,true
+BFA,bfa-les-parameters.csv,rural,hlthedu.budget_share,0.0483,0.0483,0.0,true
+BFA,bfa-les-parameters.csv,rural,hlthedu.elasticity_raw,1.1793,1.1793,0.0,true
+BFA,bfa-les-parameters.csv,rural,hlthedu.elasticity,1.1793,1.1793,0.0,true
+BFA,bfa-les-parameters.csv,rural,hlthedu.survey,EHCVM 2018/19,EHCVM 2018/19,0.0,true
+BFA,bfa-les-parameters.csv,rural,hlthedu.year,2018,2018,0.0,true
+BFA,bfa-les-parameters.csv,rural,housing.budget_share,0.1415,0.1415,0.0,true
+BFA,bfa-les-parameters.csv,rural,housing.elasticity_raw,0.3241,0.3241,0.0,true
+BFA,bfa-les-parameters.csv,rural,housing.elasticity,0.3241,0.3241,0.0,true
+BFA,bfa-les-parameters.csv,rural,housing.survey,EHCVM 2018/19,EHCVM 2018/19,0.0,true
+BFA,bfa-les-parameters.csv,rural,housing.year,2018,2018,0.0,true
+BFA,bfa-les-parameters.csv,rural,durables.budget_share,0.0627,0.0627,0.0,true
+BFA,bfa-les-parameters.csv,rural,durables.elasticity_raw,1.3208,1.3208,0.0,true
+BFA,bfa-les-parameters.csv,rural,durables.elasticity,1.3208,1.3208,0.0,true
+BFA,bfa-les-parameters.csv,rural,durables.survey,EHCVM 2018/19,EHCVM 2018/19,0.0,true
+BFA,bfa-les-parameters.csv,rural,durables.year,2018,2018,0.0,true
+BFA,bfa-les-parameters.csv,rural,other.budget_share,0.2213,0.2213,0.0,true
+BFA,bfa-les-parameters.csv,rural,other.elasticity_raw,1.156,1.156,0.0,true
+BFA,bfa-les-parameters.csv,rural,other.elasticity,1.156,1.156,0.0,true
+BFA,bfa-les-parameters.csv,rural,other.survey,EHCVM 2018/19,EHCVM 2018/19,0.0,true
+BFA,bfa-les-parameters.csv,rural,other.year,2018,2018,0.0,true
+BFA,bfa-les-parameters.csv,urban,food.budget_share,0.4351,0.4351,0.0,true
+BFA,bfa-les-parameters.csv,urban,food.elasticity_raw,0.8705,0.8705,0.0,true
+BFA,bfa-les-parameters.csv,urban,food.elasticity,0.8705,0.8705,0.0,true
+BFA,bfa-les-parameters.csv,urban,food.survey,EHCVM 2018/19,EHCVM 2018/19,0.0,true
+BFA,bfa-les-parameters.csv,urban,food.year,2018,2018,0.0,true
+BFA,bfa-les-parameters.csv,urban,hlthedu.budget_share,0.0729,0.0729,0.0,true
+BFA,bfa-les-parameters.csv,urban,hlthedu.elasticity_raw,1.1906,1.1906,0.0,true
+BFA,bfa-les-parameters.csv,urban,hlthedu.elasticity,1.1906,1.1906,0.0,true
+BFA,bfa-les-parameters.csv,urban,hlthedu.survey,EHCVM 2018/19,EHCVM 2018/19,0.0,true
+BFA,bfa-les-parameters.csv,urban,hlthedu.year,2018,2018,0.0,true
+BFA,bfa-les-parameters.csv,urban,housing.budget_share,0.1565,0.1565,0.0,true
+BFA,bfa-les-parameters.csv,urban,housing.elasticity_raw,0.8971,0.8971,0.0,true
+BFA,bfa-les-parameters.csv,urban,housing.elasticity,0.8971,0.8971,0.0,true
+BFA,bfa-les-parameters.csv,urban,housing.survey,EHCVM 2018/19,EHCVM 2018/19,0.0,true
+BFA,bfa-les-parameters.csv,urban,housing.year,2018,2018,0.0,true
+BFA,bfa-les-parameters.csv,urban,durables.budget_share,0.0962,0.0962,0.0,true
+BFA,bfa-les-parameters.csv,urban,durables.elasticity_raw,1.4195,1.4195,0.0,true
+BFA,bfa-les-parameters.csv,urban,durables.elasticity,1.4195,1.4195,0.0,true
+BFA,bfa-les-parameters.csv,urban,durables.survey,EHCVM 2018/19,EHCVM 2018/19,0.0,true
+BFA,bfa-les-parameters.csv,urban,durables.year,2018,2018,0.0,true
+BFA,bfa-les-parameters.csv,urban,other.budget_share,0.2393,0.2393,0.0,true
+BFA,bfa-les-parameters.csv,urban,other.elasticity_raw,1.0761,1.0761,0.0,true
+BFA,bfa-les-parameters.csv,urban,other.elasticity,1.0761,1.0761,0.0,true
+BFA,bfa-les-parameters.csv,urban,other.survey,EHCVM 2018/19,EHCVM 2018/19,0.0,true
+BFA,bfa-les-parameters.csv,urban,other.year,2018,2018,0.0,true
+BFA,bfa-survey-summary.csv,rural,households,2135456,2135456,0.0,true
+BFA,bfa-survey-summary.csv,rural,population,15047565,15047565,0.0,true
+BFA,bfa-survey-summary.csv,rural,hhsize,7.05,7.05,0.0,true
+BFA,bfa-survey-summary.csv,rural,poverty_p0,0.5112,0.5112,0.0,true
+BFA,bfa-survey-summary.csv,rural,gini,0.2989,0.2989,0.0,true
+BFA,bfa-survey-summary.csv,rural,pc_consumption_usd,369.0,369.0,0.0,true
+BFA,bfa-survey-summary.csv,rural,frisch,-4.287,-4.287,0.0,true
+BFA,bfa-survey-summary.csv,rural,obs,3861,3861,0.0,true
+BFA,bfa-survey-summary.csv,rural,survey,EHCVM 2018/19,EHCVM 2018/19,0.0,true
+BFA,bfa-survey-summary.csv,rural,year,2018,2018,0.0,true
+BFA,bfa-survey-summary.csv,urban,households,971912,971912,0.0,true
+BFA,bfa-survey-summary.csv,urban,population,5196513,5196513,0.0,true
+BFA,bfa-survey-summary.csv,urban,hhsize,5.35,5.35,0.0,true
+BFA,bfa-survey-summary.csv,urban,poverty_p0,0.1315,0.1315,0.0,true
+BFA,bfa-survey-summary.csv,urban,gini,0.3916,0.3916,0.0,true
+BFA,bfa-survey-summary.csv,urban,pc_consumption_usd,1085.5,1085.5,0.0,true
+BFA,bfa-survey-summary.csv,urban,frisch,-2.907,-2.907,0.0,true
+BFA,bfa-survey-summary.csv,urban,obs,3149,3149,0.0,true
+BFA,bfa-survey-summary.csv,urban,survey,EHCVM 2018/19,EHCVM 2018/19,0.0,true
+BFA,bfa-survey-summary.csv,urban,year,2018,2018,0.0,true
+CIV,civ-les-parameters.csv,rural,food.budget_share,0.582,0.582,0.0,true
+CIV,civ-les-parameters.csv,rural,food.elasticity_raw,0.9833,0.9833,0.0,true
+CIV,civ-les-parameters.csv,rural,food.elasticity,0.9833,0.9833,0.0,true
+CIV,civ-les-parameters.csv,rural,food.survey,EHCVM 2018/19,EHCVM 2018/19,0.0,true
+CIV,civ-les-parameters.csv,rural,food.year,2018,2018,0.0,true
+CIV,civ-les-parameters.csv,rural,hlthedu.budget_share,0.0462,0.0462,0.0,true
+CIV,civ-les-parameters.csv,rural,hlthedu.elasticity_raw,1.0117,1.0117,0.0,true
+CIV,civ-les-parameters.csv,rural,hlthedu.elasticity,1.0117,1.0117,0.0,true
+CIV,civ-les-parameters.csv,rural,hlthedu.survey,EHCVM 2018/19,EHCVM 2018/19,0.0,true
+CIV,civ-les-parameters.csv,rural,hlthedu.year,2018,2018,0.0,true
+CIV,civ-les-parameters.csv,rural,housing.budget_share,0.1268,0.1268,0.0,true
+CIV,civ-les-parameters.csv,rural,housing.elasticity_raw,0.6118,0.6118,0.0,true
+CIV,civ-les-parameters.csv,rural,housing.elasticity,0.6118,0.6118,0.0,true
+CIV,civ-les-parameters.csv,rural,housing.survey,EHCVM 2018/19,EHCVM 2018/19,0.0,true
+CIV,civ-les-parameters.csv,rural,housing.year,2018,2018,0.0,true
+CIV,civ-les-parameters.csv,rural,durables.budget_share,0.0332,0.0332,0.0,true
+CIV,civ-les-parameters.csv,rural,durables.elasticity_raw,1.4583,1.4583,0.0,true
+CIV,civ-les-parameters.csv,rural,durables.elasticity,1.4583,1.4583,0.0,true
+CIV,civ-les-parameters.csv,rural,durables.survey,EHCVM 2018/19,EHCVM 2018/19,0.0,true
+CIV,civ-les-parameters.csv,rural,durables.year,2018,2018,0.0,true
+CIV,civ-les-parameters.csv,rural,other.budget_share,0.2118,0.2118,0.0,true
+CIV,civ-les-parameters.csv,rural,other.elasticity_raw,1.204,1.204,0.0,true
+CIV,civ-les-parameters.csv,rural,other.elasticity,1.204,1.204,0.0,true
+CIV,civ-les-parameters.csv,rural,other.survey,EHCVM 2018/19,EHCVM 2018/19,0.0,true
+CIV,civ-les-parameters.csv,rural,other.year,2018,2018,0.0,true
+CIV,civ-les-parameters.csv,urban,food.budget_share,0.513,0.513,0.0,true
+CIV,civ-les-parameters.csv,urban,food.elasticity_raw,0.8523,0.8523,0.0,true
+CIV,civ-les-parameters.csv,urban,food.elasticity,0.8523,0.8523,0.0,true
+CIV,civ-les-parameters.csv,urban,food.survey,EHCVM 2018/19,EHCVM 2018/19,0.0,true
+CIV,civ-les-parameters.csv,urban,food.year,2018,2018,0.0,true
+CIV,civ-les-parameters.csv,urban,hlthedu.budget_share,0.0551,0.0551,0.0,true
+CIV,civ-les-parameters.csv,urban,hlthedu.elasticity_raw,1.0731,1.0731,0.0,true
+CIV,civ-les-parameters.csv,urban,hlthedu.elasticity,1.0731,1.0731,0.0,true
+CIV,civ-les-parameters.csv,urban,hlthedu.survey,EHCVM 2018/19,EHCVM 2018/19,0.0,true
+CIV,civ-les-parameters.csv,urban,hlthedu.year,2018,2018,0.0,true
+CIV,civ-les-parameters.csv,urban,housing.budget_share,0.1665,0.1665,0.0,true
+CIV,civ-les-parameters.csv,urban,housing.elasticity_raw,1.0246,1.0246,0.0,true
+CIV,civ-les-parameters.csv,urban,housing.elasticity,1.0246,1.0246,0.0,true
+CIV,civ-les-parameters.csv,urban,housing.survey,EHCVM 2018/19,EHCVM 2018/19,0.0,true
+CIV,civ-les-parameters.csv,urban,housing.year,2018,2018,0.0,true
+CIV,civ-les-parameters.csv,urban,durables.budget_share,0.0428,0.0428,0.0,true
+CIV,civ-les-parameters.csv,urban,durables.elasticity_raw,1.6437,1.6437,0.0,true
+CIV,civ-les-parameters.csv,urban,durables.elasticity,1.6437,1.6437,0.0,true
+CIV,civ-les-parameters.csv,urban,durables.survey,EHCVM 2018/19,EHCVM 2018/19,0.0,true
+CIV,civ-les-parameters.csv,urban,durables.year,2018,2018,0.0,true
+CIV,civ-les-parameters.csv,urban,other.budget_share,0.2226,0.2226,0.0,true
+CIV,civ-les-parameters.csv,urban,other.elasticity_raw,1.1802,1.1802,0.0,true
+CIV,civ-les-parameters.csv,urban,other.elasticity,1.1802,1.1802,0.0,true
+CIV,civ-les-parameters.csv,urban,other.survey,EHCVM 2018/19,EHCVM 2018/19,0.0,true
+CIV,civ-les-parameters.csv,urban,other.year,2018,2018,0.0,true
+CIV,civ-survey-summary.csv,rural,households,2738389,2738389,0.0,true
+CIV,civ-survey-summary.csv,rural,population,12571080,12571080,0.0,true
+CIV,civ-survey-summary.csv,rural,hhsize,4.59,4.59,0.0,true
+CIV,civ-survey-summary.csv,rural,poverty_p0,0.5466,0.5466,0.0,true
+CIV,civ-survey-summary.csv,rural,gini,0.293,0.293,0.0,true
+CIV,civ-survey-summary.csv,rural,pc_consumption_usd,623.4,623.4,0.0,true
+CIV,civ-survey-summary.csv,rural,frisch,-3.55,-3.55,0.0,true
+CIV,civ-survey-summary.csv,rural,obs,7718,7718,0.0,true
+CIV,civ-survey-summary.csv,rural,survey,EHCVM 2018/19,EHCVM 2018/19,0.0,true
+CIV,civ-survey-summary.csv,rural,year,2018,2018,0.0,true
+CIV,civ-survey-summary.csv,urban,households,3022518,3022518,0.0,true
+CIV,civ-survey-summary.csv,urban,population,12940372,12940372,0.0,true
+CIV,civ-survey-summary.csv,urban,hhsize,4.28,4.28,0.0,true
+CIV,civ-survey-summary.csv,urban,poverty_p0,0.2467,0.2467,0.0,true
+CIV,civ-survey-summary.csv,urban,gini,0.3475,0.3475,0.0,true
+CIV,civ-survey-summary.csv,urban,pc_consumption_usd,1158.5,1158.5,0.0,true
+CIV,civ-survey-summary.csv,urban,frisch,-2.84,-2.84,0.0,true
+CIV,civ-survey-summary.csv,urban,obs,5274,5274,0.0,true
+CIV,civ-survey-summary.csv,urban,survey,EHCVM 2018/19,EHCVM 2018/19,0.0,true
+CIV,civ-survey-summary.csv,urban,year,2018,2018,0.0,true
+MLI,mli-les-parameters.csv,rural,food.budget_share,0.6002,0.6002,0.0,true
+MLI,mli-les-parameters.csv,rural,food.elasticity_raw,0.9104,0.9104,0.0,true
+MLI,mli-les-parameters.csv,rural,food.elasticity,0.9104,0.9104,0.0,true
+MLI,mli-les-parameters.csv,rural,food.survey,EHCVM 2018/19,EHCVM 2018/19,0.0,true
+MLI,mli-les-parameters.csv,rural,food.year,2018,2018,0.0,true
+MLI,mli-les-parameters.csv,rural,hlthedu.budget_share,0.0421,0.0421,0.0,true
+MLI,mli-les-parameters.csv,rural,hlthedu.elasticity_raw,1.4591,1.4591,0.0,true
+MLI,mli-les-parameters.csv,rural,hlthedu.elasticity,1.4591,1.4591,0.0,true
+MLI,mli-les-parameters.csv,rural,hlthedu.survey,EHCVM 2018/19,EHCVM 2018/19,0.0,true
+MLI,mli-les-parameters.csv,rural,hlthedu.year,2018,2018,0.0,true
+MLI,mli-les-parameters.csv,rural,housing.budget_share,0.1441,0.1441,0.0,true
+MLI,mli-les-parameters.csv,rural,housing.elasticity_raw,0.6394,0.6394,0.0,true
+MLI,mli-les-parameters.csv,rural,housing.elasticity,0.6394,0.6394,0.0,true
+MLI,mli-les-parameters.csv,rural,housing.survey,EHCVM 2018/19,EHCVM 2018/19,0.0,true
+MLI,mli-les-parameters.csv,rural,housing.year,2018,2018,0.0,true
+MLI,mli-les-parameters.csv,rural,durables.budget_share,0.0405,0.0405,0.0,true
+MLI,mli-les-parameters.csv,rural,durables.elasticity_raw,1.4273,1.4273,0.0,true
+MLI,mli-les-parameters.csv,rural,durables.elasticity,1.4273,1.4273,0.0,true
+MLI,mli-les-parameters.csv,rural,durables.survey,EHCVM 2018/19,EHCVM 2018/19,0.0,true
+MLI,mli-les-parameters.csv,rural,durables.year,2018,2018,0.0,true
+MLI,mli-les-parameters.csv,rural,other.budget_share,0.1732,0.1732,0.0,true
+MLI,mli-les-parameters.csv,rural,other.elasticity_raw,1.3991,1.3991,0.0,true
+MLI,mli-les-parameters.csv,rural,other.elasticity,1.3991,1.3991,0.0,true
+MLI,mli-les-parameters.csv,rural,other.survey,EHCVM 2018/19,EHCVM 2018/19,0.0,true
+MLI,mli-les-parameters.csv,rural,other.year,2018,2018,0.0,true
+MLI,mli-les-parameters.csv,urban,food.budget_share,0.5159,0.5159,0.0,true
+MLI,mli-les-parameters.csv,urban,food.elasticity_raw,0.856,0.856,0.0,true
+MLI,mli-les-parameters.csv,urban,food.elasticity,0.856,0.856,0.0,true
+MLI,mli-les-parameters.csv,urban,food.survey,EHCVM 2018/19,EHCVM 2018/19,0.0,true
+MLI,mli-les-parameters.csv,urban,food.year,2018,2018,0.0,true
+MLI,mli-les-parameters.csv,urban,hlthedu.budget_share,0.0527,0.0527,0.0,true
+MLI,mli-les-parameters.csv,urban,hlthedu.elasticity_raw,1.2588,1.2588,0.0,true
+MLI,mli-les-parameters.csv,urban,hlthedu.elasticity,1.2588,1.2588,0.0,true
+MLI,mli-les-parameters.csv,urban,hlthedu.survey,EHCVM 2018/19,EHCVM 2018/19,0.0,true
+MLI,mli-les-parameters.csv,urban,hlthedu.year,2018,2018,0.0,true
+MLI,mli-les-parameters.csv,urban,housing.budget_share,0.1507,0.1507,0.0,true
+MLI,mli-les-parameters.csv,urban,housing.elasticity_raw,0.8424,0.8424,0.0,true
+MLI,mli-les-parameters.csv,urban,housing.elasticity,0.8424,0.8424,0.0,true
+MLI,mli-les-parameters.csv,urban,housing.survey,EHCVM 2018/19,EHCVM 2018/19,0.0,true
+MLI,mli-les-parameters.csv,urban,housing.year,2018,2018,0.0,true
+MLI,mli-les-parameters.csv,urban,durables.budget_share,0.0601,0.0601,0.0,true
+MLI,mli-les-parameters.csv,urban,durables.elasticity_raw,1.5175,1.5175,0.0,true
+MLI,mli-les-parameters.csv,urban,durables.elasticity,1.5175,1.5175,0.0,true
+MLI,mli-les-parameters.csv,urban,durables.survey,EHCVM 2018/19,EHCVM 2018/19,0.0,true
+MLI,mli-les-parameters.csv,urban,durables.year,2018,2018,0.0,true
+MLI,mli-les-parameters.csv,urban,other.budget_share,0.2206,0.2206,0.0,true
+MLI,mli-les-parameters.csv,urban,other.elasticity_raw,1.2414,1.2414,0.0,true
+MLI,mli-les-parameters.csv,urban,other.elasticity,1.2414,1.2414,0.0,true
+MLI,mli-les-parameters.csv,urban,other.survey,EHCVM 2018/19,EHCVM 2018/19,0.0,true
+MLI,mli-les-parameters.csv,urban,other.year,2018,2018,0.0,true
+MLI,mli-survey-summary.csv,rural,households,1978680,1978680,0.0,true
+MLI,mli-survey-summary.csv,rural,population,14574670,14574670,0.0,true
+MLI,mli-survey-summary.csv,rural,hhsize,7.37,7.37,0.0,true
+MLI,mli-survey-summary.csv,rural,poverty_p0,0.5052,0.5052,0.0,true
+MLI,mli-survey-summary.csv,rural,gini,0.2979,0.2979,0.0,true
+MLI,mli-survey-summary.csv,rural,pc_consumption_usd,509.7,509.7,0.0,true
+MLI,mli-survey-summary.csv,rural,frisch,-3.817,-3.817,0.0,true
+MLI,mli-survey-summary.csv,rural,obs,3850,3850,0.0,true
+MLI,mli-survey-summary.csv,rural,survey,EHCVM 2018/19,EHCVM 2018/19,0.0,true
+MLI,mli-survey-summary.csv,rural,year,2018,2018,0.0,true
+MLI,mli-survey-summary.csv,urban,households,779952,779952,0.0,true
+MLI,mli-survey-summary.csv,urban,population,5120830,5120830,0.0,true
+MLI,mli-survey-summary.csv,urban,hhsize,6.57,6.57,0.0,true
+MLI,mli-survey-summary.csv,urban,poverty_p0,0.1821,0.1821,0.0,true
+MLI,mli-survey-summary.csv,urban,gini,0.3285,0.3285,0.0,true
+MLI,mli-survey-summary.csv,urban,pc_consumption_usd,1039.8,1039.8,0.0,true
+MLI,mli-survey-summary.csv,urban,frisch,-2.953,-2.953,0.0,true
+MLI,mli-survey-summary.csv,urban,obs,2752,2752,0.0,true
+MLI,mli-survey-summary.csv,urban,survey,EHCVM 2018/19,EHCVM 2018/19,0.0,true
+MLI,mli-survey-summary.csv,urban,year,2018,2018,0.0,true
+NER,ner-les-parameters.csv,rural,food.budget_share,0.6282,0.6282,0.0,true
+NER,ner-les-parameters.csv,rural,food.elasticity_raw,1.0796,1.0796,0.0,true
+NER,ner-les-parameters.csv,rural,food.elasticity,1.0796,1.0796,0.0,true
+NER,ner-les-parameters.csv,rural,food.survey,EHCVM 2018/19,EHCVM 2018/19,0.0,true
+NER,ner-les-parameters.csv,rural,food.year,2018,2018,0.0,true
+NER,ner-les-parameters.csv,rural,hlthedu.budget_share,0.0327,0.0327,0.0,true
+NER,ner-les-parameters.csv,rural,hlthedu.elasticity_raw,1.3568,1.3568,0.0,true
+NER,ner-les-parameters.csv,rural,hlthedu.elasticity,1.3568,1.3568,0.0,true
+NER,ner-les-parameters.csv,rural,hlthedu.survey,EHCVM 2018/19,EHCVM 2018/19,0.0,true
+NER,ner-les-parameters.csv,rural,hlthedu.year,2018,2018,0.0,true
+NER,ner-les-parameters.csv,rural,housing.budget_share,0.1908,0.1908,0.0,true
+NER,ner-les-parameters.csv,rural,housing.elasticity_raw,0.4109,0.4109,0.0,true
+NER,ner-les-parameters.csv,rural,housing.elasticity,0.4109,0.4109,0.0,true
+NER,ner-les-parameters.csv,rural,housing.survey,EHCVM 2018/19,EHCVM 2018/19,0.0,true
+NER,ner-les-parameters.csv,rural,housing.year,2018,2018,0.0,true
+NER,ner-les-parameters.csv,rural,durables.budget_share,0.0262,0.0262,0.0,true
+NER,ner-les-parameters.csv,rural,durables.elasticity_raw,1.3856,1.3856,0.0,true
+NER,ner-les-parameters.csv,rural,durables.elasticity,1.3856,1.3856,0.0,true
+NER,ner-les-parameters.csv,rural,durables.survey,EHCVM 2018/19,EHCVM 2018/19,0.0,true
+NER,ner-les-parameters.csv,rural,durables.year,2018,2018,0.0,true
+NER,ner-les-parameters.csv,rural,other.budget_share,0.1221,0.1221,0.0,true
+NER,ner-les-parameters.csv,rural,other.elasticity_raw,1.3327,1.3327,0.0,true
+NER,ner-les-parameters.csv,rural,other.elasticity,1.3327,1.3327,0.0,true
+NER,ner-les-parameters.csv,rural,other.survey,EHCVM 2018/19,EHCVM 2018/19,0.0,true
+NER,ner-les-parameters.csv,rural,other.year,2018,2018,0.0,true
+NER,ner-les-parameters.csv,urban,food.budget_share,0.5499,0.5499,0.0,true
+NER,ner-les-parameters.csv,urban,food.elasticity_raw,0.8126,0.8126,0.0,true
+NER,ner-les-parameters.csv,urban,food.elasticity,0.8126,0.8126,0.0,true
+NER,ner-les-parameters.csv,urban,food.survey,EHCVM 2018/19,EHCVM 2018/19,0.0,true
+NER,ner-les-parameters.csv,urban,food.year,2018,2018,0.0,true
+NER,ner-les-parameters.csv,urban,hlthedu.budget_share,0.05,0.05,0.0,true
+NER,ner-les-parameters.csv,urban,hlthedu.elasticity_raw,1.2521,1.2521,0.0,true
+NER,ner-les-parameters.csv,urban,hlthedu.elasticity,1.2521,1.2521,0.0,true
+NER,ner-les-parameters.csv,urban,hlthedu.survey,EHCVM 2018/19,EHCVM 2018/19,0.0,true
+NER,ner-les-parameters.csv,urban,hlthedu.year,2018,2018,0.0,true
+NER,ner-les-parameters.csv,urban,housing.budget_share,0.1576,0.1576,0.0,true
+NER,ner-les-parameters.csv,urban,housing.elasticity_raw,0.9531,0.9531,0.0,true
+NER,ner-les-parameters.csv,urban,housing.elasticity,0.9531,0.9531,0.0,true
+NER,ner-les-parameters.csv,urban,housing.survey,EHCVM 2018/19,EHCVM 2018/19,0.0,true
+NER,ner-les-parameters.csv,urban,housing.year,2018,2018,0.0,true
+NER,ner-les-parameters.csv,urban,durables.budget_share,0.0525,0.0525,0.0,true
+NER,ner-les-parameters.csv,urban,durables.elasticity_raw,1.7097,1.7097,0.0,true
+NER,ner-les-parameters.csv,urban,durables.elasticity,1.7097,1.7097,0.0,true
+NER,ner-les-parameters.csv,urban,durables.survey,EHCVM 2018/19,EHCVM 2018/19,0.0,true
+NER,ner-les-parameters.csv,urban,durables.year,2018,2018,0.0,true
+NER,ner-les-parameters.csv,urban,other.budget_share,0.19,0.19,0.0,true
+NER,ner-les-parameters.csv,urban,other.elasticity_raw,1.3188,1.3188,0.0,true
+NER,ner-les-parameters.csv,urban,other.elasticity,1.3188,1.3188,0.0,true
+NER,ner-les-parameters.csv,urban,other.survey,EHCVM 2018/19,EHCVM 2018/19,0.0,true
+NER,ner-les-parameters.csv,urban,other.year,2018,2018,0.0,true
+NER,ner-survey-summary.csv,rural,households,3044720,3044720,0.0,true
+NER,ner-survey-summary.csv,rural,population,18165352,18165352,0.0,true
+NER,ner-survey-summary.csv,rural,hhsize,5.97,5.97,0.0,true
+NER,ner-survey-summary.csv,rural,poverty_p0,0.4676,0.4676,0.0,true
+NER,ner-survey-summary.csv,rural,gini,0.2833,0.2833,0.0,true
+NER,ner-survey-summary.csv,rural,pc_consumption_usd,359.8,359.8,0.0,true
+NER,ner-survey-summary.csv,rural,frisch,-4.326,-4.326,0.0,true
+NER,ner-survey-summary.csv,rural,obs,4447,4447,0.0,true
+NER,ner-survey-summary.csv,rural,survey,EHCVM 2018/19,EHCVM 2018/19,0.0,true
+NER,ner-survey-summary.csv,rural,year,2018,2018,0.0,true
+NER,ner-survey-summary.csv,urban,households,627735,627735,0.0,true
+NER,ner-survey-summary.csv,urban,population,3715338,3715338,0.0,true
+NER,ner-survey-summary.csv,urban,hhsize,5.92,5.92,0.0,true
+NER,ner-survey-summary.csv,urban,poverty_p0,0.1179,0.1179,0.0,true
+NER,ner-survey-summary.csv,urban,gini,0.3845,0.3845,0.0,true
+NER,ner-survey-summary.csv,urban,pc_consumption_usd,913.6,913.6,0.0,true
+NER,ner-survey-summary.csv,urban,frisch,-3.093,-3.093,0.0,true
+NER,ner-survey-summary.csv,urban,obs,1577,1577,0.0,true
+NER,ner-survey-summary.csv,urban,survey,EHCVM 2018/19,EHCVM 2018/19,0.0,true
+NER,ner-survey-summary.csv,urban,year,2018,2018,0.0,true
+SEN,sen-les-parameters.csv,rural,food.budget_share,0.5452,0.5452,0.0,true
+SEN,sen-les-parameters.csv,rural,food.elasticity_raw,0.9594,0.9594,0.0,true
+SEN,sen-les-parameters.csv,rural,food.elasticity,0.9594,0.9594,0.0,true
+SEN,sen-les-parameters.csv,rural,food.survey,EHCVM 2018/19,EHCVM 2018/19,0.0,true
+SEN,sen-les-parameters.csv,rural,food.year,2018,2018,0.0,true
+SEN,sen-les-parameters.csv,rural,hlthedu.budget_share,0.0389,0.0389,0.0,true
+SEN,sen-les-parameters.csv,rural,hlthedu.elasticity_raw,1.2782,1.2782,0.0,true
+SEN,sen-les-parameters.csv,rural,hlthedu.elasticity,1.2782,1.2782,0.0,true
+SEN,sen-les-parameters.csv,rural,hlthedu.survey,EHCVM 2018/19,EHCVM 2018/19,0.0,true
+SEN,sen-les-parameters.csv,rural,hlthedu.year,2018,2018,0.0,true
+SEN,sen-les-parameters.csv,rural,housing.budget_share,0.1946,0.1946,0.0,true
+SEN,sen-les-parameters.csv,rural,housing.elasticity_raw,0.417,0.417,0.0,true
+SEN,sen-les-parameters.csv,rural,housing.elasticity,0.417,0.417,0.0,true
+SEN,sen-les-parameters.csv,rural,housing.survey,EHCVM 2018/19,EHCVM 2018/19,0.0,true
+SEN,sen-les-parameters.csv,rural,housing.year,2018,2018,0.0,true
+SEN,sen-les-parameters.csv,rural,durables.budget_share,0.0669,0.0669,0.0,true
+SEN,sen-les-parameters.csv,rural,durables.elasticity_raw,2.0857,2.0857,0.0,true
+SEN,sen-les-parameters.csv,rural,durables.elasticity,2.0857,2.0857,0.0,true
+SEN,sen-les-parameters.csv,rural,durables.survey,EHCVM 2018/19,EHCVM 2018/19,0.0,true
+SEN,sen-les-parameters.csv,rural,durables.year,2018,2018,0.0,true
+SEN,sen-les-parameters.csv,rural,other.budget_share,0.1544,0.1544,0.0,true
+SEN,sen-les-parameters.csv,rural,other.elasticity_raw,1.3375,1.3375,0.0,true
+SEN,sen-les-parameters.csv,rural,other.elasticity,1.3375,1.3375,0.0,true
+SEN,sen-les-parameters.csv,rural,other.survey,EHCVM 2018/19,EHCVM 2018/19,0.0,true
+SEN,sen-les-parameters.csv,rural,other.year,2018,2018,0.0,true
+SEN,sen-les-parameters.csv,urban,food.budget_share,0.4814,0.4814,0.0,true
+SEN,sen-les-parameters.csv,urban,food.elasticity_raw,0.7583,0.7583,0.0,true
+SEN,sen-les-parameters.csv,urban,food.elasticity,0.7583,0.7583,0.0,true
+SEN,sen-les-parameters.csv,urban,food.survey,EHCVM 2018/19,EHCVM 2018/19,0.0,true
+SEN,sen-les-parameters.csv,urban,food.year,2018,2018,0.0,true
+SEN,sen-les-parameters.csv,urban,hlthedu.budget_share,0.0557,0.0557,0.0,true
+SEN,sen-les-parameters.csv,urban,hlthedu.elasticity_raw,1.353,1.353,0.0,true
+SEN,sen-les-parameters.csv,urban,hlthedu.elasticity,1.353,1.353,0.0,true
+SEN,sen-les-parameters.csv,urban,hlthedu.survey,EHCVM 2018/19,EHCVM 2018/19,0.0,true
+SEN,sen-les-parameters.csv,urban,hlthedu.year,2018,2018,0.0,true
+SEN,sen-les-parameters.csv,urban,housing.budget_share,0.1824,0.1824,0.0,true
+SEN,sen-les-parameters.csv,urban,housing.elasticity_raw,0.9949,0.9949,0.0,true
+SEN,sen-les-parameters.csv,urban,housing.elasticity,0.9949,0.9949,0.0,true
+SEN,sen-les-parameters.csv,urban,housing.survey,EHCVM 2018/19,EHCVM 2018/19,0.0,true
+SEN,sen-les-parameters.csv,urban,housing.year,2018,2018,0.0,true
+SEN,sen-les-parameters.csv,urban,durables.budget_share,0.0783,0.0783,0.0,true
+SEN,sen-les-parameters.csv,urban,durables.elasticity_raw,1.4917,1.4917,0.0,true
+SEN,sen-les-parameters.csv,urban,durables.elasticity,1.4917,1.4917,0.0,true
+SEN,sen-les-parameters.csv,urban,durables.survey,EHCVM 2018/19,EHCVM 2018/19,0.0,true
+SEN,sen-les-parameters.csv,urban,durables.year,2018,2018,0.0,true
+SEN,sen-les-parameters.csv,urban,other.budget_share,0.2023,0.2023,0.0,true
+SEN,sen-les-parameters.csv,urban,other.elasticity_raw,1.2922,1.2922,0.0,true
+SEN,sen-les-parameters.csv,urban,other.elasticity,1.2922,1.2922,0.0,true
+SEN,sen-les-parameters.csv,urban,other.survey,EHCVM 2018/19,EHCVM 2018/19,0.0,true
+SEN,sen-les-parameters.csv,urban,other.year,2018,2018,0.0,true
+SEN,sen-survey-summary.csv,rural,households,833911,833911,0.0,true
+SEN,sen-survey-summary.csv,rural,population,8491954,8491954,0.0,true
+SEN,sen-survey-summary.csv,rural,hhsize,10.18,10.18,0.0,true
+SEN,sen-survey-summary.csv,rural,poverty_p0,0.5357,0.5357,0.0,true
+SEN,sen-survey-summary.csv,rural,gini,0.2729,0.2729,0.0,true
+SEN,sen-survey-summary.csv,rural,pc_consumption_usd,606.8,606.8,0.0,true
+SEN,sen-survey-summary.csv,rural,frisch,-3.584,-3.584,0.0,true
+SEN,sen-survey-summary.csv,rural,obs,3215,3215,0.0,true
+SEN,sen-survey-summary.csv,rural,survey,EHCVM 2018/19,EHCVM 2018/19,0.0,true
+SEN,sen-survey-summary.csv,rural,year,2018,2018,0.0,true
+SEN,sen-survey-summary.csv,urban,households,957776,957776,0.0,true
+SEN,sen-survey-summary.csv,urban,population,7475522,7475522,0.0,true
+SEN,sen-survey-summary.csv,urban,hhsize,7.81,7.81,0.0,true
+SEN,sen-survey-summary.csv,urban,poverty_p0,0.1984,0.1984,0.0,true
+SEN,sen-survey-summary.csv,urban,gini,0.3513,0.3513,0.0,true
+SEN,sen-survey-summary.csv,urban,pc_consumption_usd,1286.2,1286.2,0.0,true
+SEN,sen-survey-summary.csv,urban,frisch,-2.735,-2.735,0.0,true
+SEN,sen-survey-summary.csv,urban,obs,3941,3941,0.0,true
+SEN,sen-survey-summary.csv,urban,survey,EHCVM 2018/19,EHCVM 2018/19,0.0,true
+SEN,sen-survey-summary.csv,urban,year,2018,2018,0.0,true
+TGO,tgo-les-parameters.csv,rural,food.budget_share,0.5549,0.5549,0.0,true
+TGO,tgo-les-parameters.csv,rural,food.elasticity_raw,0.9386,0.9386,0.0,true
+TGO,tgo-les-parameters.csv,rural,food.elasticity,0.9386,0.9386,0.0,true
+TGO,tgo-les-parameters.csv,rural,food.survey,EHCVM 2018/19,EHCVM 2018/19,0.0,true
+TGO,tgo-les-parameters.csv,rural,food.year,2018,2018,0.0,true
+TGO,tgo-les-parameters.csv,rural,hlthedu.budget_share,0.0592,0.0592,0.0,true
+TGO,tgo-les-parameters.csv,rural,hlthedu.elasticity_raw,1.2294,1.2294,0.0,true
+TGO,tgo-les-parameters.csv,rural,hlthedu.elasticity,1.2294,1.2294,0.0,true
+TGO,tgo-les-parameters.csv,rural,hlthedu.survey,EHCVM 2018/19,EHCVM 2018/19,0.0,true
+TGO,tgo-les-parameters.csv,rural,hlthedu.year,2018,2018,0.0,true
+TGO,tgo-les-parameters.csv,rural,housing.budget_share,0.1277,0.1277,0.0,true
+TGO,tgo-les-parameters.csv,rural,housing.elasticity_raw,0.5963,0.5963,0.0,true
+TGO,tgo-les-parameters.csv,rural,housing.elasticity,0.5963,0.5963,0.0,true
+TGO,tgo-les-parameters.csv,rural,housing.survey,EHCVM 2018/19,EHCVM 2018/19,0.0,true
+TGO,tgo-les-parameters.csv,rural,housing.year,2018,2018,0.0,true
+TGO,tgo-les-parameters.csv,rural,durables.budget_share,0.0295,0.0295,0.0,true
+TGO,tgo-les-parameters.csv,rural,durables.elasticity_raw,1.4067,1.4067,0.0,true
+TGO,tgo-les-parameters.csv,rural,durables.elasticity,1.4067,1.4067,0.0,true
+TGO,tgo-les-parameters.csv,rural,durables.survey,EHCVM 2018/19,EHCVM 2018/19,0.0,true
+TGO,tgo-les-parameters.csv,rural,durables.year,2018,2018,0.0,true
+TGO,tgo-les-parameters.csv,rural,other.budget_share,0.2287,0.2287,0.0,true
+TGO,tgo-les-parameters.csv,rural,other.elasticity_raw,1.2627,1.2627,0.0,true
+TGO,tgo-les-parameters.csv,rural,other.elasticity,1.2627,1.2627,0.0,true
+TGO,tgo-les-parameters.csv,rural,other.survey,EHCVM 2018/19,EHCVM 2018/19,0.0,true
+TGO,tgo-les-parameters.csv,rural,other.year,2018,2018,0.0,true
+TGO,tgo-les-parameters.csv,urban,food.budget_share,0.4628,0.4628,0.0,true
+TGO,tgo-les-parameters.csv,urban,food.elasticity_raw,0.8433,0.8433,0.0,true
+TGO,tgo-les-parameters.csv,urban,food.elasticity,0.8433,0.8433,0.0,true
+TGO,tgo-les-parameters.csv,urban,food.survey,EHCVM 2018/19,EHCVM 2018/19,0.0,true
+TGO,tgo-les-parameters.csv,urban,food.year,2018,2018,0.0,true
+TGO,tgo-les-parameters.csv,urban,hlthedu.budget_share,0.08,0.08,0.0,true
+TGO,tgo-les-parameters.csv,urban,hlthedu.elasticity_raw,1.2201,1.2201,0.0,true
+TGO,tgo-les-parameters.csv,urban,hlthedu.elasticity,1.2201,1.2201,0.0,true
+TGO,tgo-les-parameters.csv,urban,hlthedu.survey,EHCVM 2018/19,EHCVM 2018/19,0.0,true
+TGO,tgo-les-parameters.csv,urban,hlthedu.year,2018,2018,0.0,true
+TGO,tgo-les-parameters.csv,urban,housing.budget_share,0.1459,0.1459,0.0,true
+TGO,tgo-les-parameters.csv,urban,housing.elasticity_raw,0.816,0.816,0.0,true
+TGO,tgo-les-parameters.csv,urban,housing.elasticity,0.816,0.816,0.0,true
+TGO,tgo-les-parameters.csv,urban,housing.survey,EHCVM 2018/19,EHCVM 2018/19,0.0,true
+TGO,tgo-les-parameters.csv,urban,housing.year,2018,2018,0.0,true
+TGO,tgo-les-parameters.csv,urban,durables.budget_share,0.052,0.052,0.0,true
+TGO,tgo-les-parameters.csv,urban,durables.elasticity_raw,1.6829,1.6829,0.0,true
+TGO,tgo-les-parameters.csv,urban,durables.elasticity,1.6829,1.6829,0.0,true
+TGO,tgo-les-parameters.csv,urban,durables.survey,EHCVM 2018/19,EHCVM 2018/19,0.0,true
+TGO,tgo-les-parameters.csv,urban,durables.year,2018,2018,0.0,true
+TGO,tgo-les-parameters.csv,urban,other.budget_share,0.2593,0.2593,0.0,true
+TGO,tgo-les-parameters.csv,urban,other.elasticity_raw,1.1782,1.1782,0.0,true
+TGO,tgo-les-parameters.csv,urban,other.elasticity,1.1782,1.1782,0.0,true
+TGO,tgo-les-parameters.csv,urban,other.survey,EHCVM 2018/19,EHCVM 2018/19,0.0,true
+TGO,tgo-les-parameters.csv,urban,other.year,2018,2018,0.0,true
+TGO,tgo-survey-summary.csv,rural,households,964838,964838,0.0,true
+TGO,tgo-survey-summary.csv,rural,population,4503842,4503842,0.0,true
+TGO,tgo-survey-summary.csv,rural,hhsize,4.67,4.67,0.0,true
+TGO,tgo-survey-summary.csv,rural,poverty_p0,0.5875,0.5875,0.0,true
+TGO,tgo-survey-summary.csv,rural,gini,0.3307,0.3307,0.0,true
+TGO,tgo-survey-summary.csv,rural,pc_consumption_usd,472.8,472.8,0.0,true
+TGO,tgo-survey-summary.csv,rural,frisch,-3.921,-3.921,0.0,true
+TGO,tgo-survey-summary.csv,rural,obs,3901,3901,0.0,true
+TGO,tgo-survey-summary.csv,rural,survey,EHCVM 2018/19,EHCVM 2018/19,0.0,true
+TGO,tgo-survey-summary.csv,rural,year,2018,2018,0.0,true
+TGO,tgo-survey-summary.csv,urban,households,847663,847663,0.0,true
+TGO,tgo-survey-summary.csv,urban,population,3131649,3131649,0.0,true
+TGO,tgo-survey-summary.csv,urban,hhsize,3.69,3.69,0.0,true
+TGO,tgo-survey-summary.csv,urban,poverty_p0,0.2652,0.2652,0.0,true
+TGO,tgo-survey-summary.csv,urban,gini,0.3726,0.3726,0.0,true
+TGO,tgo-survey-summary.csv,urban,pc_consumption_usd,1089.4,1089.4,0.0,true
+TGO,tgo-survey-summary.csv,urban,frisch,-2.903,-2.903,0.0,true
+TGO,tgo-survey-summary.csv,urban,obs,2270,2270,0.0,true
+TGO,tgo-survey-summary.csv,urban,survey,EHCVM 2018/19,EHCVM 2018/19,0.0,true
+TGO,tgo-survey-summary.csv,urban,year,2018,2018,0.0,true
+MWI,mwi-les-parameters.csv,rural,food.budget_share,0.6455,0.6455,0.0,true
+MWI,mwi-les-parameters.csv,rural,food.elasticity_raw,1.0026,1.0026,0.0,true
+MWI,mwi-les-parameters.csv,rural,food.elasticity,1.0026,1.0026,0.0,true
+MWI,mwi-les-parameters.csv,rural,food.survey,IHS4 2016/17,IHS4 2016/17,0.0,true
+MWI,mwi-les-parameters.csv,rural,food.year,2016,2016,0.0,true
+MWI,mwi-les-parameters.csv,rural,hlthedu.budget_share,0.0334,0.0334,0.0,true
+MWI,mwi-les-parameters.csv,rural,hlthedu.elasticity_raw,1.4217,1.4217,0.0,true
+MWI,mwi-les-parameters.csv,rural,hlthedu.elasticity,1.4217,1.4217,0.0,true
+MWI,mwi-les-parameters.csv,rural,hlthedu.survey,IHS4 2016/17,IHS4 2016/17,0.0,true
+MWI,mwi-les-parameters.csv,rural,hlthedu.year,2016,2016,0.0,true
+MWI,mwi-les-parameters.csv,rural,housing.budget_share,0.1895,0.1895,0.0,true
+MWI,mwi-les-parameters.csv,rural,housing.elasticity_raw,0.4562,0.4562,0.0,true
+MWI,mwi-les-parameters.csv,rural,housing.elasticity,0.4562,0.4562,0.0,true
+MWI,mwi-les-parameters.csv,rural,housing.survey,IHS4 2016/17,IHS4 2016/17,0.0,true
+MWI,mwi-les-parameters.csv,rural,housing.year,2016,2016,0.0,true
+MWI,mwi-les-parameters.csv,rural,durables.budget_share,0.0217,0.0217,0.0,true
+MWI,mwi-les-parameters.csv,rural,durables.elasticity_raw,1.7343,1.7343,0.0,true
+MWI,mwi-les-parameters.csv,rural,durables.elasticity,1.7343,1.7343,0.0,true
+MWI,mwi-les-parameters.csv,rural,durables.survey,IHS4 2016/17,IHS4 2016/17,0.0,true
+MWI,mwi-les-parameters.csv,rural,durables.year,2016,2016,0.0,true
+MWI,mwi-les-parameters.csv,rural,other.budget_share,0.1099,0.1099,0.0,true
+MWI,mwi-les-parameters.csv,rural,other.elasticity_raw,1.6491,1.6491,0.0,true
+MWI,mwi-les-parameters.csv,rural,other.elasticity,1.6491,1.6491,0.0,true
+MWI,mwi-les-parameters.csv,rural,other.survey,IHS4 2016/17,IHS4 2016/17,0.0,true
+MWI,mwi-les-parameters.csv,rural,other.year,2016,2016,0.0,true
+MWI,mwi-les-parameters.csv,urban,food.budget_share,0.5473,0.5473,0.0,true
+MWI,mwi-les-parameters.csv,urban,food.elasticity_raw,0.8236,0.8236,0.0,true
+MWI,mwi-les-parameters.csv,urban,food.elasticity,0.8236,0.8236,0.0,true
+MWI,mwi-les-parameters.csv,urban,food.survey,IHS4 2016/17,IHS4 2016/17,0.0,true
+MWI,mwi-les-parameters.csv,urban,food.year,2016,2016,0.0,true
+MWI,mwi-les-parameters.csv,urban,hlthedu.budget_share,0.0438,0.0438,0.0,true
+MWI,mwi-les-parameters.csv,urban,hlthedu.elasticity_raw,1.6529,1.6529,0.0,true
+MWI,mwi-les-parameters.csv,urban,hlthedu.elasticity,1.6529,1.6529,0.0,true
+MWI,mwi-les-parameters.csv,urban,hlthedu.survey,IHS4 2016/17,IHS4 2016/17,0.0,true
+MWI,mwi-les-parameters.csv,urban,hlthedu.year,2016,2016,0.0,true
+MWI,mwi-les-parameters.csv,urban,housing.budget_share,0.2037,0.2037,0.0,true
+MWI,mwi-les-parameters.csv,urban,housing.elasticity_raw,0.6854,0.6854,0.0,true
+MWI,mwi-les-parameters.csv,urban,housing.elasticity,0.6854,0.6854,0.0,true
+MWI,mwi-les-parameters.csv,urban,housing.survey,IHS4 2016/17,IHS4 2016/17,0.0,true
+MWI,mwi-les-parameters.csv,urban,housing.year,2016,2016,0.0,true
+MWI,mwi-les-parameters.csv,urban,durables.budget_share,0.0391,0.0391,0.0,true
+MWI,mwi-les-parameters.csv,urban,durables.elasticity_raw,2.3748,2.3748,0.0,true
+MWI,mwi-les-parameters.csv,urban,durables.elasticity,2.3748,2.3748,0.0,true
+MWI,mwi-les-parameters.csv,urban,durables.survey,IHS4 2016/17,IHS4 2016/17,0.0,true
+MWI,mwi-les-parameters.csv,urban,durables.year,2016,2016,0.0,true
+MWI,mwi-les-parameters.csv,urban,other.budget_share,0.1661,0.1661,0.0,true
+MWI,mwi-les-parameters.csv,urban,other.elasticity_raw,1.4714,1.4714,0.0,true
+MWI,mwi-les-parameters.csv,urban,other.elasticity,1.4714,1.4714,0.0,true
+MWI,mwi-les-parameters.csv,urban,other.survey,IHS4 2016/17,IHS4 2016/17,0.0,true
+MWI,mwi-les-parameters.csv,urban,other.year,2016,2016,0.0,true
+MWI,mwi-survey-summary.csv,rural,households,3073888,3073888,0.0,true
+MWI,mwi-survey-summary.csv,rural,population,13215108,13215108,0.0,true
+MWI,mwi-survey-summary.csv,rural,hhsize,4.3,4.3,0.0,true
+MWI,mwi-survey-summary.csv,rural,poverty_p0,0.5945,0.5945,0.0,true
+MWI,mwi-survey-summary.csv,rural,gini,0.3198,0.3198,0.0,true
+MWI,mwi-survey-summary.csv,rural,pc_consumption_usd,201.4,201.4,0.0,true
+MWI,mwi-survey-summary.csv,rural,frisch,-5.332,-5.332,0.0,true
+MWI,mwi-survey-summary.csv,rural,obs,10175,10175,0.0,true
+MWI,mwi-survey-summary.csv,rural,survey,IHS4 2016/17,IHS4 2016/17,0.0,true
+MWI,mwi-survey-summary.csv,rural,year,2016,2016,0.0,true
+MWI,mwi-survey-summary.csv,urban,households,723426,723426,0.0,true
+MWI,mwi-survey-summary.csv,urban,population,3092772,3092772,0.0,true
+MWI,mwi-survey-summary.csv,urban,hhsize,4.28,4.28,0.0,true
+MWI,mwi-survey-summary.csv,urban,poverty_p0,0.1771,0.1771,0.0,true
+MWI,mwi-survey-summary.csv,urban,gini,0.4985,0.4985,0.0,true
+MWI,mwi-survey-summary.csv,urban,pc_consumption_usd,632.3,632.3,0.0,true
+MWI,mwi-survey-summary.csv,urban,frisch,-3.532,-3.532,0.0,true
+MWI,mwi-survey-summary.csv,urban,obs,2272,2272,0.0,true
+MWI,mwi-survey-summary.csv,urban,survey,IHS4 2016/17,IHS4 2016/17,0.0,true
+MWI,mwi-survey-summary.csv,urban,year,2016,2016,0.0,true
+TZA,tza-les-parameters.csv,rural,food.budget_share,0.7049,0.7049,0.0,true
+TZA,tza-les-parameters.csv,rural,food.elasticity_raw,0.9071,0.9071,0.0,true
+TZA,tza-les-parameters.csv,rural,food.elasticity,0.9071,0.9071,0.0,true
+TZA,tza-les-parameters.csv,rural,food.survey,NPS Wave 4 2014/15,NPS Wave 4 2014/15,0.0,true
+TZA,tza-les-parameters.csv,rural,food.year,2014,2014,0.0,true
+TZA,tza-les-parameters.csv,rural,hlthedu.budget_share,0.0568,0.0568,0.0,true
+TZA,tza-les-parameters.csv,rural,hlthedu.elasticity_raw,1.3482,1.3482,0.0,true
+TZA,tza-les-parameters.csv,rural,hlthedu.elasticity,1.3482,1.3482,0.0,true
+TZA,tza-les-parameters.csv,rural,hlthedu.survey,NPS Wave 4 2014/15,NPS Wave 4 2014/15,0.0,true
+TZA,tza-les-parameters.csv,rural,hlthedu.year,2014,2014,0.0,true
+TZA,tza-les-parameters.csv,rural,housing.budget_share,0.0735,0.0735,0.0,true
+TZA,tza-les-parameters.csv,rural,housing.elasticity_raw,0.8418,0.8418,0.0,true
+TZA,tza-les-parameters.csv,rural,housing.elasticity,0.8418,0.8418,0.0,true
+TZA,tza-les-parameters.csv,rural,housing.survey,NPS Wave 4 2014/15,NPS Wave 4 2014/15,0.0,true
+TZA,tza-les-parameters.csv,rural,housing.year,2014,2014,0.0,true
+TZA,tza-les-parameters.csv,rural,durables.budget_share,0.0074,0.0074,0.0,true
+TZA,tza-les-parameters.csv,rural,durables.elasticity_raw,1.5377,1.5377,0.0,true
+TZA,tza-les-parameters.csv,rural,durables.elasticity,1.5377,1.5377,0.0,true
+TZA,tza-les-parameters.csv,rural,durables.survey,NPS Wave 4 2014/15,NPS Wave 4 2014/15,0.0,true
+TZA,tza-les-parameters.csv,rural,durables.year,2014,2014,0.0,true
+TZA,tza-les-parameters.csv,rural,other.budget_share,0.1574,0.1574,0.0,true
+TZA,tza-les-parameters.csv,rural,other.elasticity_raw,1.339,1.339,0.0,true
+TZA,tza-les-parameters.csv,rural,other.elasticity,1.339,1.339,0.0,true
+TZA,tza-les-parameters.csv,rural,other.survey,NPS Wave 4 2014/15,NPS Wave 4 2014/15,0.0,true
+TZA,tza-les-parameters.csv,rural,other.year,2014,2014,0.0,true
+TZA,tza-les-parameters.csv,urban,food.budget_share,0.5624,0.5624,0.0,true
+TZA,tza-les-parameters.csv,urban,food.elasticity_raw,0.8333,0.8333,0.0,true
+TZA,tza-les-parameters.csv,urban,food.elasticity,0.8333,0.8333,0.0,true
+TZA,tza-les-parameters.csv,urban,food.survey,NPS Wave 4 2014/15,NPS Wave 4 2014/15,0.0,true
+TZA,tza-les-parameters.csv,urban,food.year,2014,2014,0.0,true
+TZA,tza-les-parameters.csv,urban,hlthedu.budget_share,0.0665,0.0665,0.0,true
+TZA,tza-les-parameters.csv,urban,hlthedu.elasticity_raw,1.653,1.653,0.0,true
+TZA,tza-les-parameters.csv,urban,hlthedu.elasticity,1.653,1.653,0.0,true
+TZA,tza-les-parameters.csv,urban,hlthedu.survey,NPS Wave 4 2014/15,NPS Wave 4 2014/15,0.0,true
+TZA,tza-les-parameters.csv,urban,hlthedu.year,2014,2014,0.0,true
+TZA,tza-les-parameters.csv,urban,housing.budget_share,0.1627,0.1627,0.0,true
+TZA,tza-les-parameters.csv,urban,housing.elasticity_raw,0.924,0.924,0.0,true
+TZA,tza-les-parameters.csv,urban,housing.elasticity,0.924,0.924,0.0,true
+TZA,tza-les-parameters.csv,urban,housing.survey,NPS Wave 4 2014/15,NPS Wave 4 2014/15,0.0,true
+TZA,tza-les-parameters.csv,urban,housing.year,2014,2014,0.0,true
+TZA,tza-les-parameters.csv,urban,durables.budget_share,0.013,0.013,0.0,true
+TZA,tza-les-parameters.csv,urban,durables.elasticity_raw,1.4033,1.4033,0.0,true
+TZA,tza-les-parameters.csv,urban,durables.elasticity,1.4033,1.4033,0.0,true
+TZA,tza-les-parameters.csv,urban,durables.survey,NPS Wave 4 2014/15,NPS Wave 4 2014/15,0.0,true
+TZA,tza-les-parameters.csv,urban,durables.year,2014,2014,0.0,true
+TZA,tza-les-parameters.csv,urban,other.budget_share,0.1954,0.1954,0.0,true
+TZA,tza-les-parameters.csv,urban,other.elasticity_raw,1.294,1.294,0.0,true
+TZA,tza-les-parameters.csv,urban,other.elasticity,1.294,1.294,0.0,true
+TZA,tza-les-parameters.csv,urban,other.survey,NPS Wave 4 2014/15,NPS Wave 4 2014/15,0.0,true
+TZA,tza-les-parameters.csv,urban,other.year,2014,2014,0.0,true
+TZA,tza-survey-summary.csv,rural,households,6649353,6649353,0.0,true
+TZA,tza-survey-summary.csv,rural,population,33949812,33949812,0.0,true
+TZA,tza-survey-summary.csv,rural,hhsize,5.11,5.11,0.0,true
+TZA,tza-survey-summary.csv,rural,poverty_p0,0.3073,0.3073,0.0,true
+TZA,tza-survey-summary.csv,rural,gini,0.355,0.355,0.0,true
+TZA,tza-survey-summary.csv,rural,pc_consumption_usd,379.6,379.6,0.0,true
+TZA,tza-survey-summary.csv,rural,frisch,-4.244,-4.244,0.0,true
+TZA,tza-survey-summary.csv,rural,obs,2096,2096,0.0,true
+TZA,tza-survey-summary.csv,rural,survey,NPS Wave 4 2014/15,NPS Wave 4 2014/15,0.0,true
+TZA,tza-survey-summary.csv,rural,year,2014,2014,0.0,true
+TZA,tza-survey-summary.csv,urban,households,3501314,3501314,0.0,true
+TZA,tza-survey-summary.csv,urban,population,14151563,14151563,0.0,true
+TZA,tza-survey-summary.csv,urban,hhsize,4.04,4.04,0.0,true
+TZA,tza-survey-summary.csv,urban,poverty_p0,0.0637,0.0637,0.0,true
+TZA,tza-survey-summary.csv,urban,gini,0.4134,0.4134,0.0,true
+TZA,tza-survey-summary.csv,urban,pc_consumption_usd,980.0,980.0,0.0,true
+TZA,tza-survey-summary.csv,urban,frisch,-3.016,-3.016,0.0,true
+TZA,tza-survey-summary.csv,urban,obs,1256,1256,0.0,true
+TZA,tza-survey-summary.csv,urban,survey,NPS Wave 4 2014/15,NPS Wave 4 2014/15,0.0,true
+TZA,tza-survey-summary.csv,urban,year,2014,2014,0.0,true
+UGA,uga-les-parameters.csv,rural,food.budget_share,0.555,0.555,0.0,true
+UGA,uga-les-parameters.csv,rural,food.elasticity_raw,0.7821,0.7821,0.0,true
+UGA,uga-les-parameters.csv,rural,food.elasticity,0.7821,0.7821,0.0,true
+UGA,uga-les-parameters.csv,rural,food.survey,UNPS 2018/19,UNPS 2018/19,0.0,true
+UGA,uga-les-parameters.csv,rural,food.year,2018,2018,0.0,true
+UGA,uga-les-parameters.csv,rural,hlthedu.budget_share,0.1603,0.1603,0.0,true
+UGA,uga-les-parameters.csv,rural,hlthedu.elasticity_raw,1.584,1.584,0.0,true
+UGA,uga-les-parameters.csv,rural,hlthedu.elasticity,1.584,1.584,0.0,true
+UGA,uga-les-parameters.csv,rural,hlthedu.survey,UNPS 2018/19,UNPS 2018/19,0.0,true
+UGA,uga-les-parameters.csv,rural,hlthedu.year,2018,2018,0.0,true
+UGA,uga-les-parameters.csv,rural,housing.budget_share,0.1568,0.1568,0.0,true
+UGA,uga-les-parameters.csv,rural,housing.elasticity_raw,0.9257,0.9257,0.0,true
+UGA,uga-les-parameters.csv,rural,housing.elasticity,0.9257,0.9257,0.0,true
+UGA,uga-les-parameters.csv,rural,housing.survey,UNPS 2018/19,UNPS 2018/19,0.0,true
+UGA,uga-les-parameters.csv,rural,housing.year,2018,2018,0.0,true
+UGA,uga-les-parameters.csv,rural,durables.budget_share,0.0251,0.0251,0.0,true
+UGA,uga-les-parameters.csv,rural,durables.elasticity_raw,1.5441,1.5441,0.0,true
+UGA,uga-les-parameters.csv,rural,durables.elasticity,1.5441,1.5441,0.0,true
+UGA,uga-les-parameters.csv,rural,durables.survey,UNPS 2018/19,UNPS 2018/19,0.0,true
+UGA,uga-les-parameters.csv,rural,durables.year,2018,2018,0.0,true
+UGA,uga-les-parameters.csv,rural,other.budget_share,0.1027,0.1027,0.0,true
+UGA,uga-les-parameters.csv,rural,other.elasticity_raw,1.2462,1.2462,0.0,true
+UGA,uga-les-parameters.csv,rural,other.elasticity,1.2462,1.2462,0.0,true
+UGA,uga-les-parameters.csv,rural,other.survey,UNPS 2018/19,UNPS 2018/19,0.0,true
+UGA,uga-les-parameters.csv,rural,other.year,2018,2018,0.0,true
+UGA,uga-les-parameters.csv,urban,food.budget_share,0.4539,0.4539,0.0,true
+UGA,uga-les-parameters.csv,urban,food.elasticity_raw,0.7002,0.7002,0.0,true
+UGA,uga-les-parameters.csv,urban,food.elasticity,0.7002,0.7002,0.0,true
+UGA,uga-les-parameters.csv,urban,food.survey,UNPS 2018/19,UNPS 2018/19,0.0,true
+UGA,uga-les-parameters.csv,urban,food.year,2018,2018,0.0,true
+UGA,uga-les-parameters.csv,urban,hlthedu.budget_share,0.1903,0.1903,0.0,true
+UGA,uga-les-parameters.csv,urban,hlthedu.elasticity_raw,1.5115,1.5115,0.0,true
+UGA,uga-les-parameters.csv,urban,hlthedu.elasticity,1.5115,1.5115,0.0,true
+UGA,uga-les-parameters.csv,urban,hlthedu.survey,UNPS 2018/19,UNPS 2018/19,0.0,true
+UGA,uga-les-parameters.csv,urban,hlthedu.year,2018,2018,0.0,true
+UGA,uga-les-parameters.csv,urban,housing.budget_share,0.208,0.208,0.0,true
+UGA,uga-les-parameters.csv,urban,housing.elasticity_raw,0.9644,0.9644,0.0,true
+UGA,uga-les-parameters.csv,urban,housing.elasticity,0.9644,0.9644,0.0,true
+UGA,uga-les-parameters.csv,urban,housing.survey,UNPS 2018/19,UNPS 2018/19,0.0,true
+UGA,uga-les-parameters.csv,urban,housing.year,2018,2018,0.0,true
+UGA,uga-les-parameters.csv,urban,durables.budget_share,0.0276,0.0276,0.0,true
+UGA,uga-les-parameters.csv,urban,durables.elasticity_raw,1.2532,1.2532,0.0,true
+UGA,uga-les-parameters.csv,urban,durables.elasticity,1.2532,1.2532,0.0,true
+UGA,uga-les-parameters.csv,urban,durables.survey,UNPS 2018/19,UNPS 2018/19,0.0,true
+UGA,uga-les-parameters.csv,urban,durables.year,2018,2018,0.0,true
+UGA,uga-les-parameters.csv,urban,other.budget_share,0.1202,0.1202,0.0,true
+UGA,uga-les-parameters.csv,urban,other.elasticity_raw,1.3258,1.3258,0.0,true
+UGA,uga-les-parameters.csv,urban,other.elasticity,1.3258,1.3258,0.0,true
+UGA,uga-les-parameters.csv,urban,other.survey,UNPS 2018/19,UNPS 2018/19,0.0,true
+UGA,uga-les-parameters.csv,urban,other.year,2018,2018,0.0,true
+UGA,uga-survey-summary.csv,rural,households,5683381,5683381,0.0,true
+UGA,uga-survey-summary.csv,rural,population,27001856,27001856,0.0,true
+UGA,uga-survey-summary.csv,rural,hhsize,4.75,4.75,0.0,true
+UGA,uga-survey-summary.csv,rural,poverty_p0,0.2323,0.2323,0.0,true
+UGA,uga-survey-summary.csv,rural,gini,0.4075,0.4075,0.0,true
+UGA,uga-survey-summary.csv,rural,pc_consumption_usd,369.8,369.8,0.0,true
+UGA,uga-survey-summary.csv,rural,frisch,-4.284,-4.284,0.0,true
+UGA,uga-survey-summary.csv,rural,obs,2367,2367,0.0,true
+UGA,uga-survey-summary.csv,rural,survey,UNPS 2018/19,UNPS 2018/19,0.0,true
+UGA,uga-survey-summary.csv,rural,year,2018,2018,0.0,true
+UGA,uga-survey-summary.csv,urban,households,2940807,2940807,0.0,true
+UGA,uga-survey-summary.csv,urban,population,12045745,12045745,0.0,true
+UGA,uga-survey-summary.csv,urban,hhsize,4.1,4.1,0.0,true
+UGA,uga-survey-summary.csv,urban,poverty_p0,0.1205,0.1205,0.0,true
+UGA,uga-survey-summary.csv,urban,gini,0.4956,0.4956,0.0,true
+UGA,uga-survey-summary.csv,urban,pc_consumption_usd,708.6,708.6,0.0,true
+UGA,uga-survey-summary.csv,urban,frisch,-3.39,-3.39,0.0,true
+UGA,uga-survey-summary.csv,urban,obs,808,808,0.0,true
+UGA,uga-survey-summary.csv,urban,survey,UNPS 2018/19,UNPS 2018/19,0.0,true
+UGA,uga-survey-summary.csv,urban,year,2018,2018,0.0,true
+NGA,nga-les-parameters.csv,rural,food.budget_share,0.6363,0.6363,0.0,true
+NGA,nga-les-parameters.csv,rural,food.elasticity_raw,0.9197,0.9197,0.0,true
+NGA,nga-les-parameters.csv,rural,food.elasticity,0.9197,0.9197,0.0,true
+NGA,nga-les-parameters.csv,rural,food.survey,NLSS 2018/19,NLSS 2018/19,0.0,true
+NGA,nga-les-parameters.csv,rural,food.year,2018,2018,0.0,true
+NGA,nga-les-parameters.csv,rural,hlthedu.budget_share,0.1045,0.1045,0.0,true
+NGA,nga-les-parameters.csv,rural,hlthedu.elasticity_raw,1.2759,1.2759,0.0,true
+NGA,nga-les-parameters.csv,rural,hlthedu.elasticity,1.2759,1.2759,0.0,true
+NGA,nga-les-parameters.csv,rural,hlthedu.survey,NLSS 2018/19,NLSS 2018/19,0.0,true
+NGA,nga-les-parameters.csv,rural,hlthedu.year,2018,2018,0.0,true
+NGA,nga-les-parameters.csv,rural,housing.budget_share,0.0734,0.0734,0.0,true
+NGA,nga-les-parameters.csv,rural,housing.elasticity_raw,0.7448,0.7448,0.0,true
+NGA,nga-les-parameters.csv,rural,housing.elasticity,0.7448,0.7448,0.0,true
+NGA,nga-les-parameters.csv,rural,housing.survey,NLSS 2018/19,NLSS 2018/19,0.0,true
+NGA,nga-les-parameters.csv,rural,housing.year,2018,2018,0.0,true
+NGA,nga-les-parameters.csv,rural,durables.budget_share,0.0398,0.0398,0.0,true
+NGA,nga-les-parameters.csv,rural,durables.elasticity_raw,0.8514,0.8514,0.0,true
+NGA,nga-les-parameters.csv,rural,durables.elasticity,0.8514,0.8514,0.0,true
+NGA,nga-les-parameters.csv,rural,durables.survey,NLSS 2018/19,NLSS 2018/19,0.0,true
+NGA,nga-les-parameters.csv,rural,durables.year,2018,2018,0.0,true
+NGA,nga-les-parameters.csv,rural,other.budget_share,0.1459,0.1459,0.0,true
+NGA,nga-les-parameters.csv,rural,other.elasticity_raw,1.3213,1.3213,0.0,true
+NGA,nga-les-parameters.csv,rural,other.elasticity,1.3213,1.3213,0.0,true
+NGA,nga-les-parameters.csv,rural,other.survey,NLSS 2018/19,NLSS 2018/19,0.0,true
+NGA,nga-les-parameters.csv,rural,other.year,2018,2018,0.0,true
+NGA,nga-les-parameters.csv,urban,food.budget_share,0.552,0.552,0.0,true
+NGA,nga-les-parameters.csv,urban,food.elasticity_raw,0.8292,0.8292,0.0,true
+NGA,nga-les-parameters.csv,urban,food.elasticity,0.8292,0.8292,0.0,true
+NGA,nga-les-parameters.csv,urban,food.survey,NLSS 2018/19,NLSS 2018/19,0.0,true
+NGA,nga-les-parameters.csv,urban,food.year,2018,2018,0.0,true
+NGA,nga-les-parameters.csv,urban,hlthedu.budget_share,0.1034,0.1034,0.0,true
+NGA,nga-les-parameters.csv,urban,hlthedu.elasticity_raw,1.2606,1.2606,0.0,true
+NGA,nga-les-parameters.csv,urban,hlthedu.elasticity,1.2606,1.2606,0.0,true
+NGA,nga-les-parameters.csv,urban,hlthedu.survey,NLSS 2018/19,NLSS 2018/19,0.0,true
+NGA,nga-les-parameters.csv,urban,hlthedu.year,2018,2018,0.0,true
+NGA,nga-les-parameters.csv,urban,housing.budget_share,0.1102,0.1102,0.0,true
+NGA,nga-les-parameters.csv,urban,housing.elasticity_raw,0.9633,0.9633,0.0,true
+NGA,nga-les-parameters.csv,urban,housing.elasticity,0.9633,0.9633,0.0,true
+NGA,nga-les-parameters.csv,urban,housing.survey,NLSS 2018/19,NLSS 2018/19,0.0,true
+NGA,nga-les-parameters.csv,urban,housing.year,2018,2018,0.0,true
+NGA,nga-les-parameters.csv,urban,durables.budget_share,0.0417,0.0417,0.0,true
+NGA,nga-les-parameters.csv,urban,durables.elasticity_raw,0.9437,0.9437,0.0,true
+NGA,nga-les-parameters.csv,urban,durables.elasticity,0.9437,0.9437,0.0,true
+NGA,nga-les-parameters.csv,urban,durables.survey,NLSS 2018/19,NLSS 2018/19,0.0,true
+NGA,nga-les-parameters.csv,urban,durables.year,2018,2018,0.0,true
+NGA,nga-les-parameters.csv,urban,other.budget_share,0.1926,0.1926,0.0,true
+NGA,nga-les-parameters.csv,urban,other.elasticity_raw,1.3825,1.3825,0.0,true
+NGA,nga-les-parameters.csv,urban,other.elasticity,1.3825,1.3825,0.0,true
+NGA,nga-les-parameters.csv,urban,other.survey,NLSS 2018/19,NLSS 2018/19,0.0,true
+NGA,nga-les-parameters.csv,urban,other.year,2018,2018,0.0,true
+NGA,nga-survey-summary.csv,rural,households,24960598,24960598,0.0,true
+NGA,nga-survey-summary.csv,rural,population,135758704,135758704,0.0,true
+NGA,nga-survey-summary.csv,rural,hhsize,5.44,5.44,0.0,true
+NGA,nga-survey-summary.csv,rural,poverty_p0,0.5236,0.5236,0.0,true
+NGA,nga-survey-summary.csv,rural,gini,0.3277,0.3277,0.0,true
+NGA,nga-survey-summary.csv,rural,pc_consumption_usd,507.5,507.5,0.0,true
+NGA,nga-survey-summary.csv,rural,frisch,-3.823,-3.823,0.0,true
+NGA,nga-survey-summary.csv,rural,obs,15302,15302,0.0,true
+NGA,nga-survey-summary.csv,rural,survey,NLSS 2018/19,NLSS 2018/19,0.0,true
+NGA,nga-survey-summary.csv,rural,year,2018,2018,0.0,true
+NGA,nga-survey-summary.csv,urban,households,16423788,16423788,0.0,true
+NGA,nga-survey-summary.csv,urban,population,74451416,74451416,0.0,true
+NGA,nga-survey-summary.csv,urban,hhsize,4.53,4.53,0.0,true
+NGA,nga-survey-summary.csv,urban,poverty_p0,0.1897,0.1897,0.0,true
+NGA,nga-survey-summary.csv,urban,gini,0.3222,0.3222,0.0,true
+NGA,nga-survey-summary.csv,urban,pc_consumption_usd,838.6,838.6,0.0,true
+NGA,nga-survey-summary.csv,urban,frisch,-3.19,-3.19,0.0,true
+NGA,nga-survey-summary.csv,urban,obs,6808,6808,0.0,true
+NGA,nga-survey-summary.csv,urban,survey,NLSS 2018/19,NLSS 2018/19,0.0,true
+NGA,nga-survey-summary.csv,urban,year,2018,2018,0.0,true
+ETH,eth-les-parameters.csv,rural,food.budget_share,0.8419,0.8419,0.0,true
+ETH,eth-les-parameters.csv,rural,food.elasticity_raw,1.0266,1.0266,0.0,true
+ETH,eth-les-parameters.csv,rural,food.elasticity,1.0266,1.0266,0.0,true
+ETH,eth-les-parameters.csv,rural,food.survey,ESS Wave 4 2018/19,ESS Wave 4 2018/19,0.0,true
+ETH,eth-les-parameters.csv,rural,food.year,2018,2018,0.0,true
+ETH,eth-les-parameters.csv,rural,hlthedu.budget_share,0.0237,0.0237,0.0,true
+ETH,eth-les-parameters.csv,rural,hlthedu.elasticity_raw,0.7364,0.7364,0.0,true
+ETH,eth-les-parameters.csv,rural,hlthedu.elasticity,0.7364,0.7364,0.0,true
+ETH,eth-les-parameters.csv,rural,hlthedu.survey,ESS Wave 4 2018/19,ESS Wave 4 2018/19,0.0,true
+ETH,eth-les-parameters.csv,rural,hlthedu.year,2018,2018,0.0,true
+ETH,eth-les-parameters.csv,rural,housing.budget_share,0.0204,0.0204,0.0,true
+ETH,eth-les-parameters.csv,rural,housing.elasticity_raw,1.1804,1.1804,0.0,true
+ETH,eth-les-parameters.csv,rural,housing.elasticity,1.1804,1.1804,0.0,true
+ETH,eth-les-parameters.csv,rural,housing.survey,ESS Wave 4 2018/19,ESS Wave 4 2018/19,0.0,true
+ETH,eth-les-parameters.csv,rural,housing.year,2018,2018,0.0,true
+ETH,eth-les-parameters.csv,rural,durables.budget_share,0.0078,0.0078,0.0,true
+ETH,eth-les-parameters.csv,rural,durables.elasticity_raw,1.0792,1.0792,0.0,true
+ETH,eth-les-parameters.csv,rural,durables.elasticity,1.0792,1.0792,0.0,true
+ETH,eth-les-parameters.csv,rural,durables.survey,ESS Wave 4 2018/19,ESS Wave 4 2018/19,0.0,true
+ETH,eth-les-parameters.csv,rural,durables.year,2018,2018,0.0,true
+ETH,eth-les-parameters.csv,rural,other.budget_share,0.1062,0.1062,0.0,true
+ETH,eth-les-parameters.csv,rural,other.elasticity_raw,0.8075,0.8075,0.0,true
+ETH,eth-les-parameters.csv,rural,other.elasticity,0.8075,0.8075,0.0,true
+ETH,eth-les-parameters.csv,rural,other.survey,ESS Wave 4 2018/19,ESS Wave 4 2018/19,0.0,true
+ETH,eth-les-parameters.csv,rural,other.year,2018,2018,0.0,true
+ETH,eth-les-parameters.csv,urban,food.budget_share,0.6689,0.6689,0.0,true
+ETH,eth-les-parameters.csv,urban,food.elasticity_raw,0.9309,0.9309,0.0,true
+ETH,eth-les-parameters.csv,urban,food.elasticity,0.9309,0.9309,0.0,true
+ETH,eth-les-parameters.csv,urban,food.survey,ESS Wave 4 2018/19,ESS Wave 4 2018/19,0.0,true
+ETH,eth-les-parameters.csv,urban,food.year,2018,2018,0.0,true
+ETH,eth-les-parameters.csv,urban,hlthedu.budget_share,0.0485,0.0485,0.0,true
+ETH,eth-les-parameters.csv,urban,hlthedu.elasticity_raw,1.2328,1.2328,0.0,true
+ETH,eth-les-parameters.csv,urban,hlthedu.elasticity,1.2328,1.2328,0.0,true
+ETH,eth-les-parameters.csv,urban,hlthedu.survey,ESS Wave 4 2018/19,ESS Wave 4 2018/19,0.0,true
+ETH,eth-les-parameters.csv,urban,hlthedu.year,2018,2018,0.0,true
+ETH,eth-les-parameters.csv,urban,housing.budget_share,0.1484,0.1484,0.0,true
+ETH,eth-les-parameters.csv,urban,housing.elasticity_raw,1.1406,1.1406,0.0,true
+ETH,eth-les-parameters.csv,urban,housing.elasticity,1.1406,1.1406,0.0,true
+ETH,eth-les-parameters.csv,urban,housing.survey,ESS Wave 4 2018/19,ESS Wave 4 2018/19,0.0,true
+ETH,eth-les-parameters.csv,urban,housing.year,2018,2018,0.0,true
+ETH,eth-les-parameters.csv,urban,durables.budget_share,0.0091,0.0091,0.0,true
+ETH,eth-les-parameters.csv,urban,durables.elasticity_raw,1.4745,1.4745,0.0,true
+ETH,eth-les-parameters.csv,urban,durables.elasticity,1.4745,1.4745,0.0,true
+ETH,eth-les-parameters.csv,urban,durables.survey,ESS Wave 4 2018/19,ESS Wave 4 2018/19,0.0,true
+ETH,eth-les-parameters.csv,urban,durables.year,2018,2018,0.0,true
+ETH,eth-les-parameters.csv,urban,other.budget_share,0.125,0.125,0.0,true
+ETH,eth-les-parameters.csv,urban,other.elasticity_raw,1.0777,1.0777,0.0,true
+ETH,eth-les-parameters.csv,urban,other.elasticity,1.0777,1.0777,0.0,true
+ETH,eth-les-parameters.csv,urban,other.survey,ESS Wave 4 2018/19,ESS Wave 4 2018/19,0.0,true
+ETH,eth-les-parameters.csv,urban,other.year,2018,2018,0.0,true
+ETH,eth-survey-summary.csv,rural,households,13552817,13552817,0.0,true
+ETH,eth-survey-summary.csv,rural,population,66205364,66205364,0.0,true
+ETH,eth-survey-summary.csv,rural,hhsize,4.88,4.88,0.0,true
+ETH,eth-survey-summary.csv,rural,poverty_p0,0.5163,0.5163,0.0,true
+ETH,eth-survey-summary.csv,rural,gini,0.3682,0.3682,0.0,true
+ETH,eth-survey-summary.csv,rural,pc_consumption_usd,336.9,336.9,0.0,true
+ETH,eth-survey-summary.csv,rural,frisch,-4.43,-4.43,0.0,true
+ETH,eth-survey-summary.csv,rural,obs,3115,3115,0.0,true
+ETH,eth-survey-summary.csv,rural,survey,ESS Wave 4 2018/19,ESS Wave 4 2018/19,0.0,true
+ETH,eth-survey-summary.csv,rural,year,2018,2018,0.0,true
+ETH,eth-survey-summary.csv,urban,households,6514596,6514596,0.0,true
+ETH,eth-survey-summary.csv,urban,population,23758777,23758777,0.0,true
+ETH,eth-survey-summary.csv,urban,hhsize,3.65,3.65,0.0,true
+ETH,eth-survey-summary.csv,urban,poverty_p0,0.1928,0.1928,0.0,true
+ETH,eth-survey-summary.csv,urban,gini,0.3792,0.3792,0.0,true
+ETH,eth-survey-summary.csv,urban,pc_consumption_usd,637.2,637.2,0.0,true
+ETH,eth-survey-summary.csv,urban,frisch,-3.522,-3.522,0.0,true
+ETH,eth-survey-summary.csv,urban,obs,3655,3655,0.0,true
+ETH,eth-survey-summary.csv,urban,survey,ESS Wave 4 2018/19,ESS Wave 4 2018/19,0.0,true
+ETH,eth-survey-summary.csv,urban,year,2018,2018,0.0,true
+GHA,gha-les-parameters.csv,rural,food.budget_share,0.4902,0.4902,0.0,true
+GHA,gha-les-parameters.csv,rural,food.elasticity_raw,0.8669,0.8669,0.0,true
+GHA,gha-les-parameters.csv,rural,food.elasticity,0.8669,0.8669,0.0,true
+GHA,gha-les-parameters.csv,rural,food.survey,GSPS Wave 1 2009/10,GSPS Wave 1 2009/10,0.0,true
+GHA,gha-les-parameters.csv,rural,food.year,2009,2009,0.0,true
+GHA,gha-les-parameters.csv,rural,hlthedu.budget_share,0.1727,0.1727,0.0,true
+GHA,gha-les-parameters.csv,rural,hlthedu.elasticity_raw,1.012,1.012,0.0,true
+GHA,gha-les-parameters.csv,rural,hlthedu.elasticity,1.012,1.012,0.0,true
+GHA,gha-les-parameters.csv,rural,hlthedu.survey,GSPS Wave 1 2009/10,GSPS Wave 1 2009/10,0.0,true
+GHA,gha-les-parameters.csv,rural,hlthedu.year,2009,2009,0.0,true
+GHA,gha-les-parameters.csv,rural,housing.budget_share,0.2279,0.2279,0.0,true
+GHA,gha-les-parameters.csv,rural,housing.elasticity_raw,1.4146,1.4146,0.0,true
+GHA,gha-les-parameters.csv,rural,housing.elasticity,1.4146,1.4146,0.0,true
+GHA,gha-les-parameters.csv,rural,housing.survey,GSPS Wave 1 2009/10,GSPS Wave 1 2009/10,0.0,true
+GHA,gha-les-parameters.csv,rural,housing.year,2009,2009,0.0,true
+GHA,gha-les-parameters.csv,rural,durables.budget_share,0.0,0.0,0.0,true
+GHA,gha-les-parameters.csv,rural,durables.elasticity_raw,1.0,1.0,0.0,true
+GHA,gha-les-parameters.csv,rural,durables.elasticity,1.0,1.0,0.0,true
+GHA,gha-les-parameters.csv,rural,durables.survey,GSPS Wave 1 2009/10,GSPS Wave 1 2009/10,0.0,true
+GHA,gha-les-parameters.csv,rural,durables.year,2009,2009,0.0,true
+GHA,gha-les-parameters.csv,rural,other.budget_share,0.1092,0.1092,0.0,true
+GHA,gha-les-parameters.csv,rural,other.elasticity_raw,0.7133,0.7133,0.0,true
+GHA,gha-les-parameters.csv,rural,other.elasticity,0.7133,0.7133,0.0,true
+GHA,gha-les-parameters.csv,rural,other.survey,GSPS Wave 1 2009/10,GSPS Wave 1 2009/10,0.0,true
+GHA,gha-les-parameters.csv,rural,other.year,2009,2009,0.0,true
+GHA,gha-les-parameters.csv,urban,food.budget_share,0.3161,0.3161,0.0,true
+GHA,gha-les-parameters.csv,urban,food.elasticity_raw,0.6223,0.6223,0.0,true
+GHA,gha-les-parameters.csv,urban,food.elasticity,0.6223,0.6223,0.0,true
+GHA,gha-les-parameters.csv,urban,food.survey,GSPS Wave 1 2009/10,GSPS Wave 1 2009/10,0.0,true
+GHA,gha-les-parameters.csv,urban,food.year,2009,2009,0.0,true
+GHA,gha-les-parameters.csv,urban,hlthedu.budget_share,0.1437,0.1437,0.0,true
+GHA,gha-les-parameters.csv,urban,hlthedu.elasticity_raw,0.6646,0.6646,0.0,true
+GHA,gha-les-parameters.csv,urban,hlthedu.elasticity,0.6646,0.6646,0.0,true
+GHA,gha-les-parameters.csv,urban,hlthedu.survey,GSPS Wave 1 2009/10,GSPS Wave 1 2009/10,0.0,true
+GHA,gha-les-parameters.csv,urban,hlthedu.year,2009,2009,0.0,true
+GHA,gha-les-parameters.csv,urban,housing.budget_share,0.4453,0.4453,0.0,true
+GHA,gha-les-parameters.csv,urban,housing.elasticity_raw,1.4477,1.4477,0.0,true
+GHA,gha-les-parameters.csv,urban,housing.elasticity,1.4477,1.4477,0.0,true
+GHA,gha-les-parameters.csv,urban,housing.survey,GSPS Wave 1 2009/10,GSPS Wave 1 2009/10,0.0,true
+GHA,gha-les-parameters.csv,urban,housing.year,2009,2009,0.0,true
+GHA,gha-les-parameters.csv,urban,durables.budget_share,0.0,0.0,0.0,true
+GHA,gha-les-parameters.csv,urban,durables.elasticity_raw,1.0,1.0,0.0,true
+GHA,gha-les-parameters.csv,urban,durables.elasticity,1.0,1.0,0.0,true
+GHA,gha-les-parameters.csv,urban,durables.survey,GSPS Wave 1 2009/10,GSPS Wave 1 2009/10,0.0,true
+GHA,gha-les-parameters.csv,urban,durables.year,2009,2009,0.0,true
+GHA,gha-les-parameters.csv,urban,other.budget_share,0.0949,0.0949,0.0,true
+GHA,gha-les-parameters.csv,urban,other.elasticity_raw,0.6652,0.6652,0.0,true
+GHA,gha-les-parameters.csv,urban,other.elasticity,0.6652,0.6652,0.0,true
+GHA,gha-les-parameters.csv,urban,other.survey,GSPS Wave 1 2009/10,GSPS Wave 1 2009/10,0.0,true
+GHA,gha-les-parameters.csv,urban,other.year,2009,2009,0.0,true
+GHA,gha-survey-summary.csv,rural,households,3070052,3070052,0.0,true
+GHA,gha-survey-summary.csv,rural,population,11888574,11888574,0.0,true
+GHA,gha-survey-summary.csv,rural,hhsize,3.87,3.87,0.0,true
+GHA,gha-survey-summary.csv,rural,poverty_p0,0.2403,0.2403,0.0,true
+GHA,gha-survey-summary.csv,rural,gini,0.4247,0.4247,0.0,true
+GHA,gha-survey-summary.csv,rural,pc_consumption_usd,617.0,617.0,0.0,true
+GHA,gha-survey-summary.csv,rural,frisch,-3.563,-3.563,0.0,true
+GHA,gha-survey-summary.csv,rural,obs,2994,2994,0.0,true
+GHA,gha-survey-summary.csv,rural,survey,GSPS Wave 1 2009/10,GSPS Wave 1 2009/10,0.0,true
+GHA,gha-survey-summary.csv,rural,year,2009,2009,0.0,true
+GHA,gha-survey-summary.csv,urban,households,4031823,4031823,0.0,true
+GHA,gha-survey-summary.csv,urban,population,12286866,12286866,0.0,true
+GHA,gha-survey-summary.csv,urban,hhsize,3.05,3.05,0.0,true
+GHA,gha-survey-summary.csv,urban,poverty_p0,0.0427,0.0427,0.0,true
+GHA,gha-survey-summary.csv,urban,gini,0.4426,0.4426,0.0,true
+GHA,gha-survey-summary.csv,urban,pc_consumption_usd,1590.0,1590.0,0.0,true
+GHA,gha-survey-summary.csv,urban,frisch,-2.534,-2.534,0.0,true
+GHA,gha-survey-summary.csv,urban,obs,2009,2009,0.0,true
+GHA,gha-survey-summary.csv,urban,survey,GSPS Wave 1 2009/10,GSPS Wave 1 2009/10,0.0,true
+GHA,gha-survey-summary.csv,urban,year,2009,2009,0.0,true

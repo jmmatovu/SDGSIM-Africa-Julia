@@ -1,0 +1,11 @@
+area,group,budget_share,elasticity_raw,elasticity,survey,year
+rural,food,0.6282,1.0796,1.0796,EHCVM 2018/19,2018
+rural,hlthedu,0.0327,1.3568,1.3568,EHCVM 2018/19,2018
+rural,housing,0.1908,0.4109,0.4109,EHCVM 2018/19,2018
+rural,durables,0.0262,1.3856,1.3856,EHCVM 2018/19,2018
+rural,other,0.1221,1.3327,1.3327,EHCVM 2018/19,2018
+urban,food,0.5499,0.8126,0.8126,EHCVM 2018/19,2018
+urban,hlthedu,0.05,1.2521,1.2521,EHCVM 2018/19,2018
+urban,housing,0.1576,0.9531,0.9531,EHCVM 2018/19,2018
+urban,durables,0.0525,1.7097,1.7097,EHCVM 2018/19,2018
+urban,other,0.19,1.3188,1.3188,EHCVM 2018/19,2018

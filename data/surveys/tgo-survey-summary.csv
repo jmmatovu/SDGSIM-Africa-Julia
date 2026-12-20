@@ -1,0 +1,3 @@
+area,households,population,hhsize,poverty_p0,gini,pc_consumption_usd,frisch,obs,survey,year
+rural,964838,4503842,4.67,0.5875,0.3307,472.8,-3.921,3901,EHCVM 2018/19,2018
+urban,847663,3131649,3.69,0.2652,0.3726,1089.4,-2.903,2270,EHCVM 2018/19,2018

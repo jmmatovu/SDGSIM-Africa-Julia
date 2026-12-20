@@ -1,0 +1,147 @@
+== Kenya run 20261207-094221 (77.0 s incl. calibration), final year 2040; solves: 3×2 DataFrame
+ Row │ scenario   status
+     │ String     String
+─────┼────────────────────
+   1 │ base       Optimal
+   2 │ health+50  Optimal
+   3 │ agtfp+1    Optimal
+gdp_real
+2×4 DataFrame
+ Row │ year   base       health+50  agtfp+1
+     │ Int64  Float64?   Float64?   Float64?
+─────┼────────────────────────────────────────
+   1 │  2030  1.51082e5  1.51243e5  1.53288e5
+   2 │  2040  2.46478e5  2.46698e5  2.5305e5
+cons_real
+2×4 DataFrame
+ Row │ year   base       health+50  agtfp+1
+     │ Int64  Float64?   Float64?   Float64?
+─────┼────────────────────────────────────────
+   1 │  2030  1.18389e5  1.15065e5  1.20699e5
+   2 │  2040  1.92046e5  1.86542e5  1.98788e5
+gov_cons
+2×4 DataFrame
+ Row │ year   base      health+50  agtfp+1
+     │ Int64  Float64?  Float64?   Float64?
+─────┼──────────────────────────────────────
+   1 │  2030   21114.2    24720.4   21207.5
+   2 │  2040   34941.0    40857.2   35236.4
+unemployment
+2×4 DataFrame
+ Row │ year   base      health+50  agtfp+1
+     │ Int64  Float64?  Float64?   Float64?
+─────┼──────────────────────────────────────
+   1 │  2030   3.71405    3.67869   3.56651
+   2 │  2040   3.24098    3.21082   3.05727
+10×5 DataFrame
+ Row │ indicator  year   base      health+50  agtfp+1
+     │ String     Int64  Float64?  Float64?   Float64?
+─────┼──────────────────────────────────────────────────
+   1 │ u5mr        2030   31.7737    29.6497   31.489
+   2 │ matmr       2030  141.472    133.794   140.456
+   3 │ watar       2030   64.2915    64.2074   64.4032
+   4 │ sanar       2030   42.9821    42.8479   43.1604
+   5 │ p0          2030   20.3705    20.9393   19.617
+   6 │ u5mr        2040   24.9813    23.7261   24.6816
+   7 │ matmr       2040  116.644    111.827   115.51
+   8 │ watar       2040   69.5214    69.3989   69.8084
+   9 │ sanar       2040   51.331     51.1354   51.7891
+  10 │ p0          2040   10.015     10.3588    9.17565
+== Ghana run 20261207-094348 (63.0 s incl. calibration), final year 2040; solves: 3×2 DataFrame
+ Row │ scenario   status
+     │ String     String
+─────┼────────────────────
+   1 │ base       Optimal
+   2 │ health+50  Optimal
+   3 │ agtfp+1    Optimal
+gdp_real
+2×4 DataFrame
+ Row │ year   base       health+50  agtfp+1
+     │ Int64  Float64?   Float64?   Float64?
+─────┼─────────────────────────────────────────────
+   1 │  2030  1.2121e5   1.20908e5  123820.0
+   2 │  2040  2.32491e5  2.31838e5       2.40581e5
+cons_real
+2×4 DataFrame
+ Row │ year   base           health+50      agtfp+1
+     │ Int64  Float64?       Float64?       Float64?
+─────┼────────────────────────────────────────────────────
+   1 │  2030  95673.3        93369.5        98351.0
+   2 │  2040      1.83348e5      1.78783e5      1.91647e5
+gov_cons
+2×4 DataFrame
+ Row │ year   base      health+50  agtfp+1
+     │ Int64  Float64?  Float64?   Float64?
+─────┼──────────────────────────────────────
+   1 │  2030   10807.0    12883.7   10805.6
+   2 │  2040   21349.2    25406.7   21370.2
+unemployment
+2×4 DataFrame
+ Row │ year   base      health+50  agtfp+1
+     │ Int64  Float64?  Float64?   Float64?
+─────┼──────────────────────────────────────
+   1 │  2030   2.36424    2.41827   2.26235
+   2 │  2040   1.88312    1.90056   1.74635
+10×5 DataFrame
+ Row │ indicator  year   base       health+50  agtfp+1
+     │ String     Int64  Float64?   Float64?   Float64?
+─────┼───────────────────────────────────────────────────
+   1 │ u5mr        2030   31.0841    27.998     30.8394
+   2 │ matmr       2030  202.326    185.937    201.053
+   3 │ watar       2030   85.2211    85.1781    85.2736
+   4 │ sanar       2030   34.2384    34.0452    34.4745
+   5 │ p0          2030   10.0412    10.563      9.32192
+   6 │ u5mr        2040   22.9446    21.4333    22.757
+   7 │ matmr       2040  158.417    149.7      157.355
+   8 │ watar       2040   89.0501    88.9786    89.1905
+   9 │ sanar       2040   51.4242    51.1037    52.0537
+  10 │ p0          2040    2.81427    3.05239    2.35174
+== SierraLeone run 20261207-094451 (73.0 s incl. calibration), final year 2040; solves: 3×2 DataFrame
+ Row │ scenario   status
+     │ String     String
+─────┼────────────────────
+   1 │ base       Optimal
+   2 │ health+50  Optimal
+   3 │ agtfp+1    Optimal
+gdp_real
+2×4 DataFrame
+ Row │ year   base       health+50  agtfp+1
+     │ Int64  Float64?   Float64?   Float64?
+─────┼────────────────────────────────────────
+   1 │  2030  3.93904e7  3.95591e7  4.08001e7
+   2 │  2040  6.10409e7  6.14568e7  6.6211e7
+cons_real
+2×4 DataFrame
+ Row │ year   base       health+50  agtfp+1
+     │ Int64  Float64?   Float64?   Float64?
+─────┼────────────────────────────────────────
+   1 │  2030  3.05846e7  3.04133e7  3.20511e7
+   2 │  2040  4.64856e7  4.62961e7  5.15287e7
+gov_cons
+2×4 DataFrame
+ Row │ year   base       health+50  agtfp+1
+     │ Int64  Float64?   Float64?   Float64?
+─────┼────────────────────────────────────────
+   1 │  2030  6.76629e6  7.08827e6  6.9219e6
+   2 │  2040  1.16342e7  1.22066e7  1.23311e7
+unemployment
+2×4 DataFrame
+ Row │ year   base      health+50  agtfp+1
+     │ Int64  Float64?  Float64?   Float64?
+─────┼──────────────────────────────────────
+   1 │  2030   8.99098    8.78025   8.2618
+   2 │  2040  10.999     10.71      9.23549
+10×5 DataFrame
+ Row │ indicator  year   base      health+50  agtfp+1
+     │ String     Int64  Float64?  Float64?   Float64?
+─────┼─────────────────────────────────────────────────
+   1 │ u5mr        2030   83.059     76.0726   80.714
+   2 │ matmr       2030  440.006    409.957   430.072
+   3 │ watar       2030   65.6018    65.5603   65.9621
+   4 │ sanar       2030   29.9059    29.8215   30.6387
+   5 │ p0          2030   41.3916    41.8038   37.9299
+   6 │ u5mr        2040   66.5772    61.9661   63.2639
+   7 │ matmr       2040  369.154    348.342   354.389
+   8 │ watar       2040   70.9189    70.9098   72.1124
+   9 │ sanar       2040   40.7212    40.7025   43.1491
+  10 │ p0          2040   25.4322    25.6843   19.2904

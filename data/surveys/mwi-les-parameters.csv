@@ -1,0 +1,11 @@
+area,group,budget_share,elasticity_raw,elasticity,survey,year
+rural,food,0.6455,1.0026,1.0026,IHS4 2016/17,2016
+rural,hlthedu,0.0334,1.4217,1.4217,IHS4 2016/17,2016
+rural,housing,0.1895,0.4562,0.4562,IHS4 2016/17,2016
+rural,durables,0.0217,1.7343,1.7343,IHS4 2016/17,2016
+rural,other,0.1099,1.6491,1.6491,IHS4 2016/17,2016
+urban,food,0.5473,0.8236,0.8236,IHS4 2016/17,2016
+urban,hlthedu,0.0438,1.6529,1.6529,IHS4 2016/17,2016
+urban,housing,0.2037,0.6854,0.6854,IHS4 2016/17,2016
+urban,durables,0.0391,2.3748,2.3748,IHS4 2016/17,2016
+urban,other,0.1661,1.4714,1.4714,IHS4 2016/17,2016

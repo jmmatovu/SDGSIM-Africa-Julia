@@ -1,0 +1,11 @@
+area,group,budget_share,elasticity_raw,elasticity,survey,year
+rural,food,0.8419,1.0266,1.0266,ESS Wave 4 2018/19,2018
+rural,hlthedu,0.0237,0.7364,0.7364,ESS Wave 4 2018/19,2018
+rural,housing,0.0204,1.1804,1.1804,ESS Wave 4 2018/19,2018
+rural,durables,0.0078,1.0792,1.0792,ESS Wave 4 2018/19,2018
+rural,other,0.1062,0.8075,0.8075,ESS Wave 4 2018/19,2018
+urban,food,0.6689,0.9309,0.9309,ESS Wave 4 2018/19,2018
+urban,hlthedu,0.0485,1.2328,1.2328,ESS Wave 4 2018/19,2018
+urban,housing,0.1484,1.1406,1.1406,ESS Wave 4 2018/19,2018
+urban,durables,0.0091,1.4745,1.4745,ESS Wave 4 2018/19,2018
+urban,other,0.125,1.0777,1.0777,ESS Wave 4 2018/19,2018
